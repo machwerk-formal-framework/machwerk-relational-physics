@@ -73,6 +73,8 @@ The second edition contains a worked comparison of coherent, stochastic and temp
 
 [Runnable reproduction and reference data](reproduction/README.md).
 
+For an application-focused standalone Python interface, see the dedicated [MACHWERK Quantum Gate Analysis repository](https://github.com/machwerk-formal-framework/machwerk-quantum-gate-analysis). It includes configurable model comparisons, contrasts for independently supplied estimates, and regression tests. The versioned Formal Core release remains unchanged.
+
 ### Other examples
 
 [Applications](applications/) · [Formal examples](formal_core/examples/) · [Boundary tests](formal_core/boundary_tests/) · [Demonstrations](formal_core/demonstrations/) · [Quantity definitions](formal_core/derived_quantities/)
