@@ -1,90 +1,35 @@
-\section{Definition of $m_2$}
+\section{Recursive validity domain $m_2$}
 
-\subsection{Role of $m_2$}
-
-$m_2$ denotes the domain in which
-projected relational expressions
-remain uniquely back-referencable
-to the relational space $\mathcal{U}$.
-
-It is not a space,
-not a dimension,
-and not a physical layer.
-
-$m_2$ is a \emph{validity domain}
-for physical statements.
-
-\subsection{Formal definition}
-
-Let
+Fix a partial observation $\Pi:D\to Y$ on a declared relational set
+$\mathcal U$, and define $A=\{u\in D:|F(\Pi(u))|=1\}$.
+Fix a family $\mathcal T$ of permitted partial operations on
+$\mathcal U$. Let the monotone operator on subsets of $A$ be
 \[
-\Pi_C : \mathcal{U}_C \rightarrow m_C
+ \mathcal F(S)=\{u\in A:\forall T\in\mathcal T,\
+ u\in\operatorname{dom}T\ \text{and}\ T(u)\in S\}.
 \]
-be a projection defined relative to an explicit relational context $C$.
-The context includes the applicable TRD coupling, reference structure,
-and projection conditions.
-
-Then the corresponding validity domain is defined as:
+The strict recursive domain is
 \[
-m_2(C) := \{\, u \in \mathcal{U}_C \mid \Pi_C \text{ is injective at } u \,\}
+ m_2=\nu\mathcal F=\bigcap_{n\ge0}S_n,\quad
+ S_0=A,\quad S_{n+1}=\mathcal F(S_n).
 \]
 
-Equivalently:
-\[
-u \in m_2(C)
-\;\Longleftrightarrow\;
-\exists!\, \Pi_C^{-1}(\Pi_C(u))
-\]
+\paragraph{Proof.}
+If $S\subseteq S'$, then $\mathcal F(S)\subseteq\mathcal F(S')$.
+Since $\mathcal F(A)\subseteq A$, the iterates descend by monotonicity.
+The universal membership condition commutes with the intersection of
+this nonempty family of iterates. Thus the intersection is a fixed point.
+Every fixed point contained in $A$ lies in every $S_n$ by induction,
+so the intersection is greatest.
 
-Only within $m_2$
-does a projected statement
-possess a unique relational origin.
+The construction concerns subsets of the source domain; its target
+representation is $\Pi(m_2)$. It gives the largest individually
+reconstructible subset closed under all specified operations. With no
+operations, $m_2=A$. It may also be empty.
 
-\subsection{Context-relative uniqueness}
-
-Uniqueness is evaluated only after the context $C$ has been fixed.
-Different explicit TRD couplings or projection contexts may yield
-different values without contradiction.
-
-A contradiction occurs only if distinct values are attributed to
-the same relational state under the same context $C$ and projection $\Pi_C$.
-If the available description does not determine which context applies,
-the statement is underdetermined and therefore not admissible in $m_2(C)$.
-
-\subsection{Physical admissibility}
-
-A physical statement is admissible
-if and only if
-all relational quantities involved
-are evaluated within one explicitly fixed $m_2(C)$.
-
-Outside $m_2$,
-formal computation remains possible,
-but physical interpretation is undefined.
-
-\subsection{Dynamic character}
-
-$m_2$ is not fixed.
-
-Its extent depends on
-experimental resolution,
-measurement access,
-and validated relational reconstruction.
-
-With increasing empirical reach,
-$m_2$ may expand,
-but it never exhausts $\mathcal{U}$.
-
-\subsection{Relation to the Schwarzgrenze}
-
-The boundary of $m_2$
-is precisely the Schwarzgrenze $\Sigma$.
-
-\[
-\partial m_2 = \Sigma
-\]
-
-Crossing $\Sigma$
-marks the transition
-from physical validity
-to purely formal continuation.
+For $A=\{0,1,2\}$, $T(0)=1$, $T(1)=0$, $T(2)=3\notin A$,
+$m_2=\{0,1\}$ even though neither is an individual fixed point of $T$.
+Closure is not stationarity, dynamical stability, or a proof of
+an underlying physical law. Placement of $m_2$ depends on the context
+and operation family. A state outside $m_2$ may still support some
+identifiable quantities by fiber constancy.

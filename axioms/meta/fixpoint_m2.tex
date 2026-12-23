@@ -1,27 +1,36 @@
-\section{Fixpoint Definition of $m_2$}
+% Second-edition synchronized reference; canonical source: m2_definition.tex
+\section{Recursive validity domain $m_2$}
 
-The domain $m_2$ is not postulated as a static set.
-It is defined recursively as a fixpoint
-of relational applicability.
-
-Let $\mathcal{F}$ be an operator acting on
-sets of relational expressions such that
+Fix a partial observation $\Pi:D\to Y$ on a declared relational set
+$\mathcal U$, and define $A=\{u\in D:|F(\Pi(u))|=1\}$.
+Fix a family $\mathcal T$ of permitted partial operations on
+$\mathcal U$. Let the monotone operator on subsets of $A$ be
 \[
-\mathcal{F}(X)
+ \mathcal F(S)=\{u\in A:\forall T\in\mathcal T,\
+ u\in\operatorname{dom}T\ \text{and}\ T(u)\in S\}.
 \]
-contains exactly those relations that remain
-uniquely backprojectable under all admissible
-relational operations.
-
-Then $m_2$ is defined as the maximal fixpoint:
+The strict recursive domain is
 \[
-m_2 := \mathrm{Fix}(\mathcal{F})
+ m_2=\nu\mathcal F=\bigcap_{n\ge0}S_n,\quad
+ S_0=A,\quad S_{n+1}=\mathcal F(S_n).
 \]
 
-A relational state belongs to $m_2$
-if and only if it remains within $m_2$
-under the application of all admissible relations.
+\paragraph{Proof.}
+If $S\subseteq S'$, then $\mathcal F(S)\subseteq\mathcal F(S')$.
+Since $\mathcal F(A)\subseteq A$, the iterates descend by monotonicity.
+The universal membership condition commutes with the intersection of
+this nonempty family of iterates. Thus the intersection is a fixed point.
+Every fixed point contained in $A$ lies in every $S_n$ by induction,
+so the intersection is greatest.
 
-If a relation leaves this fixpoint,
-the computation remains formally valid
-but loses physical interpretability.
+The construction concerns subsets of the source domain; its target
+representation is $\Pi(m_2)$. It gives the largest individually
+reconstructible subset closed under all specified operations. With no
+operations, $m_2=A$. It may also be empty.
+
+For $A=\{0,1,2\}$, $T(0)=1$, $T(1)=0$, $T(2)=3\notin A$,
+$m_2=\{0,1\}$ even though neither is an individual fixed point of $T$.
+Closure is not stationarity, dynamical stability, or a proof of
+an underlying physical law. Placement of $m_2$ depends on the context
+and operation family. A state outside $m_2$ may still support some
+identifiable quantities by fiber constancy.

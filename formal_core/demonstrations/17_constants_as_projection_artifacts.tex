@@ -1,35 +1,18 @@
 \section{Physical Constants as Projection Artifacts}
 
-\subsection{Problem Class}
+Dimensionful numerical constants depend on unit choice; dimensionless
+combinations need not. For example $c$ has speed units, whereas
+$\alpha=e^2/(4\pi\epsilon_0\hbar c)$ in SI is dimensionless.
+Changing units does not change $\alpha$. Neither the measured constants
+nor their universality can be derived solely from projection consistency.
 
-Physical constants are treated
-as universal parameters.
-
-MACHWERK treats them
-as projection stabilizers.
-
-\subsection{Origin}
-
-Constants arise from:
-
-\begin{itemize}
-\item projection scale fixing
-\item relational normalization
-\item domain stabilization
-\end{itemize}
-
-\subsection{Non-Fundamentality}
-
-Constants do not exist in $\mathcal{U}$.
-They exist only within $m_2$.
-
-\subsection{Black Boundary}
-
-At projection breakdown,
-constants lose meaning
-without becoming undefined.
-
-\subsection{Conclusion}
-
-Constants are not discovered.
-They are projection-specific invariants.
+Fix a context, a partial projection $\Pi:D\to Y$, $D\subseteq\mathcal U$,
+and a statement $S:D\to Z$. Put $F(y)=\Pi^{-1}(\{y\})$.
+A projected statement exists uniquely on $\Pi(D)$ precisely when
+\[
+\Pi(u)=\Pi(v)\Longrightarrow S(u)=S(v)\quad(u,v\in D).
+\]
+Indeed, define $\bar S(y)=S(u)$ for any $u\in F(y)$.
+This establishes factorization, not full state reconstruction.
+For MACHWERK's stricter validity claim, additionally require the
+context's operation-closed $m_2\subseteq A_\Pi$ and the CRA conditions.

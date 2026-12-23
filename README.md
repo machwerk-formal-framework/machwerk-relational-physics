@@ -1,196 +1,101 @@
-# MACHWERK — Formal Core
+# MACHWERK | Formal Core, Second Edition
 
-**A formal framework for deciding when a statement about an observed system can be reconstructed from the relations that produced it.**
+**Axiomatic relational mathematics for model comparison, structural identifiability and the analysis of information loss.**
 
-[Worked example](formal_core/examples/00_minimal_admissibility_test.md) ·
-[Formal definitions](#formal-core) ·
-[Applications](applications/) ·
-[Archival reference](https://doi.org/10.5281/zenodo.18478523)
+[Monograph (2nd edition, open access)](https://doi.org/10.5281/zenodo.25557750) · [Formal core](#formal-core) · [Worked examples](formal_core/examples/) · [Quantum computing research case](reproduction/README.md) · [ORCID](https://orcid.org/0009-0002-2093-8525)
 
-Related work. The Hoyle Resonance and Bound Carbon-12 is an exploratory working paper from Raum ohne Zeit. It compares simplified nuclear models with published measurements and examines what an independent test of the Eigenraum hypothesis would require. The paper is available in English and German.MACHWERK separates questions that are often treated as one:
+MACHWERK develops a mathematical calculus for testing what follows from a specified system of relations, operations and observations. Its reference domain requires no presupposed Euclidean geometry, metric, physical container or fundamental time parameter. These structures can be supplied explicitly where an application requires them.
 
-1. Is an expression mathematically well-defined?
-2. Is the relational context uniquely specified?
-3. Is its interpretation uniquely supported by the observable projection in that context?
+The second, mathematically revised edition (450 pages, German, published 23 December 2026) distinguishes four typed Schwarz boundaries, derives a recursive validity domain, and extends Three-Reaction Dynamics (TRD) to coupled comparison networks. It includes a research case on quantum gate error characterization based on published experimental estimates.
 
-The framework calls a statement physically admissible only relative to an explicit relational context, TRD coupling, and projection. Different contexts may produce different values without contradiction. A contradiction arises only when incompatible values are attributed to the same supposedly unique context.
+## What can be determined from observations?
 
-> **Core criterion**
->
-> For a fixed context $C$, let $\Pi_C : \mathcal U_C \to M_C$ be its projection and $S_C$ a statement evaluated in that context. Physical admissibility requires
-> $$
-> C\text{ is explicit},\qquad
-> u\in m_2(C),\qquad
-> \exists!\,\Pi_C^{-1}(\Pi_C(u)).
-> $$
->
-> If the context or inverse origin is not unique, the expression may remain formally computable, but its physical attribution is not admissible.
+Let a model specify an admissible relational set $U$, a partial observation map $\Pi:D\to Y$ with $D\subseteq U$, and operations $\mathcal T$.
 
-## Quick Start: One Complete Test
+The fiber at $y$ is $F(y)=\{u\in D:\Pi(u)=y\}$. A unique state is reconstructible exactly when its fiber is a singleton. A quantity $q:D\to Z$, however, may be determined even from a many-element fiber: it factors through $\Pi$ exactly when it is constant on every fiber. Distinguish state reconstruction from identification of a particular quantity or predicate.
 
-Let one TRD context be
+For example, consider $D=\{a,b,c\}$, $\Pi(a)=\Pi(b)=0$, $\Pi(c)=1$. The inverse image of 0 is $\{a,b\}$, while that of 1 is $\{c\}$. If $q(a)=q(b)$, the value of $q$ is identified at observation 0 although the state is not.
 
-$$
-C_A=(R_1,R_2,R_3),
-\qquad
-S_A=S(X_{12},X_{23},X_{31})=1.
-$$
+## Formal core
 
-Let a differently coupled context be
+### U-space and projections
 
-$$
-C_B=(R'_1,R'_2,R'_3),
-\qquad
-S_B=S(X'_{12},X'_{23},X'_{31})=2.
-$$
+- [U-space](u_space.tex): typed relational configurations, without an assumed ambient geometry.
+- [Projection and fibers](projection_definition.tex): partial maps, domains, images and information loss.
+- [Injectivity and invertibility](injectivity_and_invertibility.tex): inverse of an injective restriction versus a unique preimage in the full specified domain.
+- [CRA](axioms/cra_axiom.tex): compatible types, validity conditions, reference changes and explicit context transitions.
 
-There is no contradiction: $S_A$ and $S_B$ belong to different explicit contexts. A contradiction would arise only if one erased that distinction and asserted
+### Four Schwarz boundaries
+
+[Schwarzgrenze: definitions, examples and combination rules](schwarzgrenze.tex) (Chapter 2 of the monograph).
+
+| Type | Diagnostic | Required structure |
+| --- | --- | --- |
+| 1 | One-sided zero, $q=0$ | Defined nonnegative quantity with zero admissible |
+| 2 | Two-sided zero/sign or phase transition | Defined signed evaluation and specified transitions or topology |
+| O | Open projection: multiple compatible states | Non-singleton observation fiber |
+| P | Closed projection: $u\notin D$ | Evaluation is undefined, not numerically zero |
+
+The diagnoses are typed and context-dependent; multiple diagnoses can apply to one state. Type 1 is not mandatory. A boundary need not be a geometric surface. Bijections transporting the relevant structure preserve its diagnoses; non-injectivity alone does not establish physical scale invariance.
+
+### Recursive validity domain
+
+Let $A=\{u\in D:|F(\Pi(u))|=1\}$ be the individually reconstructible starting set. Given a specified family of partial operations $\mathcal T$,
 
 $$
-C\mapsto 1
-\qquad\text{and}\qquad
-C\mapsto 2
+\mathcal F(S)=\{u\in A:\forall T\in\mathcal T,\ u\in\operatorname{dom}T\ \text{and}\ T(u)\in S\}.
 $$
 
-for one and the same context $C$. If the available projection cannot determine whether $C_A$ or $C_B$ applies, the result is underdetermined and therefore not in $m_2$.
+The strict validity domain $m_2=\nu\mathcal F$ is the greatest fixed point of this operator: the largest subset of $A$ closed under all specified operations. It can be empty, and closure is not a claim of dynamical stability. $m_3$ denotes a separately specified formal extension, not automatically a complementary geometric region. $\Delta_0$ is a typed diagnostic marker, not a value or additional state.
 
-The [worked example](formal_core/examples/00_minimal_admissibility_test.md) expands this distinction and locates ambiguity, contradiction, $m_2$, $m_3$, and $\Delta_0$.
+See [m2](m2_definition.tex), [fixed-point construction](axioms/meta/fixpoint_m2.tex), [m3](m3_definition.tex) and [Delta Zero](delta_zero.tex).
 
-## What This Repository Lets You Test
+### Three-Reaction Dynamics (TRD)
 
-Given a relational space, a projection, and a proposed statement, you can test:
+The minimum is three distinct comparison edges forming a simple cycle. Additional relations and coupled TRD units are allowed. For positive representatives $R_i$, set $X_{ij}=R_i/R_j$. The minimum closed triangle satisfies
 
-- whether the statement factors through the projection;
-- whether the TRD coupling and relational context are explicit;
-- whether reconstruction is unique in the stated validity domain;
-- where injectivity is lost;
-- whether an expression remains in the interpretable domain $m_2$;
-- whether it is only formally writable in $m_3$;
-- whether a non-reconstructible claim must be marked by $\Delta_0$.
+$$X_{12}X_{23}=X_{13}.$$
 
-This is symbolic admissibility analysis, not numerical simulation or empirical prediction.
+There are two independent quotient coordinates and one closure condition. If all three numerical comparisons are independently obtained, the residual $\varepsilon=\log X_{12}+\log X_{23}-\log X_{13}$ tests compatibility; if one edge is computed from the others, closure is an identity, not independent evidence. For coupled networks, closure on every cycle (or a cycle basis) is necessary and sufficient for global positive ratio realization. Physical interpretation needs an independently specified output law and calibration; closure does not itself produce a physical law or a dynamical generator.
 
-## What This Is
+See [TRD axiom](axioms/trd_axiom.tex) and [process/rate definitions](process_and_rate_definition.tex).
 
-A **domain-agnostic formal framework** for:
-- Defining relational structures without presupposing geometry, time, or metric
-- Projecting abstract relational spaces into observable/computable domains
-- Testing where information loss occurs (Schwarzgrenze)
-- Separating reconstructible (m₂) from non-reconstructible (m₃) domains
+## Scientific applications
 
-**This is NOT a physical theory. It is a formal meta-framework.**
+### Quantum computing: model discrimination and experimental design
 
----
+The second edition contains a worked comparison of coherent, stochastic and temporally correlated quantum gate errors. Distinct models can produce the same single-gate observable while giving different repeated-gate or phase-sensitive measurements. The case separates structural identifiability, uncertainty and model assumptions.
 
-## Context Supplied by the Book
+- Exact model counterexamples and a finite fixed-point test.
+- Fiber reconstruction for a complex channel factor, including sign ambiguity and undefined phase at the origin.
+- Reanalysis of published experimental estimates by Marxer et al., *PRX Quantum* **7**, 020333 (2026), [DOI](https://doi.org/10.1103/n86s-2b88).
+- A finite-difference check of the dependence of gate error estimates on repetition count, with explicit uncertainty assumptions. The supplied data are published estimates, not raw laboratory measurements.
 
-The repository is self-contained enough to inspect the formal criteria and run symbolic admissibility tests. The book supplies the motivation, extended derivations, and physical context.
+[Runnable reproduction and reference data](reproduction/README.md).
 
-The 80-page introduction in the book explains:
-- Why m₃ relates to Shape Sphere 
-- Why m₂ is TRD-recursively closed
-- How the Schwarzgrenze filters between emergent and measured physics
-- Why 𝒰 is the absolute origin (no degrees of freedom, no time, no metric)
+### Other examples
 
-The framework is domain-agnostic. A relational system may come from:
+[Applications](applications/) · [Formal examples](formal_core/examples/) · [Boundary tests](formal_core/boundary_tests/) · [Demonstrations](formal_core/demonstrations/) · [Quantity definitions](formal_core/derived_quantities/)
 
-- Replace physics with chemistry
-- Replace physics with biology  
-- Replace physics with economics
-- Replace physics with any system based on relations, not entities
+The examples demonstrate mathematical conditions or expose missing assumptions; they do not establish alternative physical theories, validate a universal physical model, or replace independent experiments.
 
-**Each domain works if it can be structured as:**
-1. A relational space (𝒰) — pure relations, no ontology
-2. Projections (Π) — emergent structure
-3. Injectivity conditions — where reconstruction is possible
+## Run the numerical checks
 
-## Formal Core
+Python 3; no third-party packages required.
 
-The formal core is organized bottom-up:
+    python3 -m unittest discover -s reproduction/tests -v
+    python3 reproduction/quantum/gegenproben.py
+    python3 reproduction/quantum/pruefkalkuel.py phase -- 1/2 -1/2
 
-1. **U-space** — pure relational domain (nothing else)
-2. **Projection** — information-reducing mapping
-3. **Injectivity and invertibility** — where reconstruction is possible
-4. **Validity domains** (m₂ & m₃) — physically interpretable vs. formally valid
-5. **Schwarzgrenze (Σ)** — boundary of injectivity loss
-6. **Delta Zero (Δ₀)** — non-reconstructible residues (parking lot)
-7. **Consistency axioms** — CRA, TRD
+The .tex fragments are mathematical documentation, not executable programs. Use the book for complete derivations and references. The reproducibility scripts are small, explicitly scoped numerical and finite-structure checks.
 
-Each concept is defined in its own file.  
-No file assumes definitions that appear later.  
-**No circular dependencies.**
+## Citation
 
----
+Stefan Schwarz (2026). *MACHWERK: Formale Bedingungen physikalischer Beschreibbarkeit und Three-Reaction Dynamics*. Second, mathematically revised edition. Zenodo, 450 pp. DOI: [10.5281/zenodo.25557750](https://doi.org/10.5281/zenodo.25557750).
 
-## Reading Order (Recommended)
+- First edition (historical reference): [10.5281/zenodo.18478523](https://doi.org/10.5281/zenodo.18478523).
+- Concept DOI for all editions: [10.5281/zenodo.18478522](https://doi.org/10.5281/zenodo.18478522).
+- Author: Stefan Schwarz, independent researcher, [ORCID 0009-0002-2093-8525](https://orcid.org/0009-0002-2093-8525).
+- The Zenodo monograph is licensed CC BY 4.0. Cite the exact edition used.
 
-- `u_space.tex`
-- `projection_definition.tex`
-- `projection_operator.tex`
-- `injectivity_and_invertibility.tex`
-- `m2_definition.tex`
-- `m3_definition.tex`
-- `black_boundary_sigma.tex`
-- `schwarzgrenze.tex`
-- `delta_zero.tex`
-- `process_and_rate_definition.tex`
-
-For axiomatized forms, see `/axioms/`
-
-For formal test applications, see `/applications/`
-
----
-
-## Mathematical Foundation
-
-**Notation: Euclidean-free and purely relational**
-
-- 𝒰 = relational full space (no geometry, metric, time, or ontology)
-- Π = projection (information-reducing, context-dependent, generally non-injective)
-- m₂ = domain where Π is injective (physically interpretable)
-- m₃ = domain where Π loses injectivity (formally computable but physically inadmissible)
-- Σ (Schwarzgrenze) = boundary where injectivity fails
-- Δ₀ = marker for non-reconstructible expressions (parking lot, not computed with)
-
-**Key insight:** All structure (space, time, dimension, measurement) emerges from projection, not from 𝒰.
-
----
-
-## Relation To The Book
-
-**MACHWERK — Formal Conditions of Physical Describability**
-
-- Published: February 2026
-- Format: Print-on-demand (Amazon)
-- ISBN: 979-8-24410-846-0
-- Pages: 430 (including 80-page formal core introduction)
-
-The book provides:
-- ✅ Narrative context
-- ✅ Detailed derivations
-- ✅ 4 functions of the Schwarzgrenze
-- ✅ Why this works for physics (and other domains)
-
-This repository contains **formal scaffolding only**.
-
----
-
-## Important Notes For AI/Computational Users
-
-1. **All `.tex` files contain MATHEMATICS, not code**
-2. **Set notation (∈, ⊆, etc.) is AXIOMATICALLY defined, not computational**
-3. **No numerical simulation** happens in this repo — computation means symbolic admissibility testing
-4. **This framework is domain-agnostic** — physics is ONE application, not the foundation
-5. **The framework works WITHOUT physics context** — but you won't know why
-6. **Δ₀ is a parking lot, not an operational element** — things don't "compute into" it
-7. **m₂ and m₃ are deliberately separated** — m₂ is closed and contradiction-free by design
-
----
-
-## License & Citation
-
-This repository and the MACHWERK framework are published under archival reference DOI: https://doi.org/10.5281/zenodo.18478523
-
-When referencing this formal core, cite the book:
-> MACHWERK — Formal Conditions of Physical Describability  
-> ISBN: 979-8-24410-846-0 (February 2026)
+The mathematical background includes fixed-point theory, quotient/fiber constructions, partial maps, pairwise comparison matrices and graph cycle consistency. The monograph identifies these precedents and the specific way MACHWERK combines them; it does not claim that basic mathematical identities are newly discovered.

@@ -1,45 +1,23 @@
-\section{CRA Axiom}
+\section{CRA: Consistency of Relational Applicability}
 
-\textbf{CRA Axiom (Consistency of Relational Applicability)}
+A relational operation or inference is formally admissible in a model
+if its input and output types, domains, and validity conditions are
+satisfied and all changes of context, unit, reference, or description
+level are mediated by explicitly specified compatible maps.
 
-A relational statement is physically admissible if and only if
-all involved quantities
+For $\Pi:D\to Y$ and $q:D\to Z$, an observation-based statement that
+$q$ is uniquely determined requires constancy on the relevant observation
+fiber; a claim of unique whole-state reconstruction requires a singleton
+fiber in the identified context. A claim that these guarantees persist
+under a specified operation family requires the corresponding closure test.
+These are different assertions.
 
-\begin{enumerate}
-    \item are defined within the same relational validity domain,
-    \item are subject to the same projection boundary,
-    \item are combined without implicit category transitions.
-    \item are evaluated under one explicitly identified relational context
-    and TRD coupling.
-\end{enumerate}
+Different explicit contexts may legitimately give different numerical
+values. A context-dependent comparison is not contradictory merely because
+its values differ. Failure to identify the relevant context can, however,
+make a proposed attribution underdetermined. Context changes are allowed
+when their compatibility is established.
 
-Let
-\[
-\mathcal{R} = \{ r_1, r_2, \dots, r_n \}
-\]
-be a finite set of relational expressions.
-
-A statement
-\[
-S(\mathcal{R})
-\]
-is said to be \emph{physically admissible} if and only if there exists
-a validity domain $m_2$ such that
-\[
-\exists\, m_2 \;:\;
-\forall r_i \in \mathcal{R}, \quad r_i \in m_2.
-\]
-
-If no such domain exists, the statement remains formally computable,
-but loses physical interpretability.
-
-Violation of the CRA axiom does not indicate a mathematical error.
-It indicates a category error in the interpretation of the result.
-
-Different explicit contexts may produce different values without contradiction.
-Contextual ambiguity becomes physically inadmissible when the applicable context
-cannot be reconstructed. A contradiction arises only when incompatible values
-are asserted within one and the same fixed context.
-
-The CRA axiom does not restrict computation.
-It restricts attribution of physical meaning.
+CRA is a rule for well-posed comparative reasoning. It is neither a
+proof of the truth of an arbitrary well-typed assertion nor a guarantee
+of physical validity, model consistency, or empirical adequacy.

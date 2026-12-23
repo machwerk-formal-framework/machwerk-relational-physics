@@ -1,18 +1,17 @@
 \section{Time as a Derived Quantity}
 
-Time is not fundamental.
+Given a count $N$ and a calibrated constant frequency $f_0>0$,
+$t=N/f_0$ has units of time. A ratio $R_a/R_b$ of commensurable rates
+is dimensionless, not a duration; conversion requires a reference unit.
+The clock model and operational calibration are additional assumptions.
 
-Time arises as a comparison
-between repeating relational processes.
-
-Let
+Fix a context, a partial projection $\Pi:D\to Y$, $D\subseteq\mathcal U$,
+and a statement $S:D\to Z$. Put $F(y)=\Pi^{-1}(\{y\})$.
+A projected statement exists uniquely on $\Pi(D)$ precisely when
 \[
-T = \frac{R_a}{R_b}
+\Pi(u)=\Pi(v)\Longrightarrow S(u)=S(v)\quad(u,v\in D).
 \]
-
-Time measurement corresponds to
-the stabilization of this ratio
-under projection.
-
-Time has no meaning in $\mathcal{U}$.
-It exists only in projected spaces.
+Indeed, define $\bar S(y)=S(u)$ for any $u\in F(y)$.
+This establishes factorization, not full state reconstruction.
+For MACHWERK's stricter validity claim, additionally require the
+context's operation-closed $m_2\subseteq A_\Pi$ and the CRA conditions.

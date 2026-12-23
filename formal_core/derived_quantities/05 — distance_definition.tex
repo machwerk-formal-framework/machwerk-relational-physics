@@ -1,25 +1,18 @@
 \section{Distance}
 
-Distance is not a fundamental quantity.
+A distance function requires a metric model $(Y,d)$ or a declared
+measurement protocol. For example $\ell=d(y_1,y_2)$, with scale chosen
+by calibration. The composition $d(\Pi(u),\Pi(v))$ can vanish for $u\ne v$
+when $\Pi$ is non-injective; it is a pseudometric on $D$ if $d$ is a metric.
+This does not prove that there is no metric on an underlying space.
 
-There is no distance in the U-space.
-
-\subsection{Emergence}
-
-Distance emerges only within projected calculation spaces
-as an ordering measure between relational configurations.
-
-\subsection{Projection Dependence}
-
-Distance depends entirely on:
-\begin{itemize}
-\item the projection $\Pi$
-\item the chosen representation space
-\end{itemize}
-
-\subsection{Boundary Behavior}
-
-At non-injective projection regions,
-distinct relational states may map to identical distances.
-
-Distance remains writable but non-interpretable.
+Fix a context, a partial projection $\Pi:D\to Y$, $D\subseteq\mathcal U$,
+and a statement $S:D\to Z$. Put $F(y)=\Pi^{-1}(\{y\})$.
+A projected statement exists uniquely on $\Pi(D)$ precisely when
+\[
+\Pi(u)=\Pi(v)\Longrightarrow S(u)=S(v)\quad(u,v\in D).
+\]
+Indeed, define $\bar S(y)=S(u)$ for any $u\in F(y)$.
+This establishes factorization, not full state reconstruction.
+For MACHWERK's stricter validity claim, additionally require the
+context's operation-closed $m_2\subseteq A_\Pi$ and the CRA conditions.

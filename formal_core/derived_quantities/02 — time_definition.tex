@@ -1,39 +1,17 @@
 \section{Time}
 
-Time is not a primitive parameter.
+Given a count $N$ and a calibrated constant frequency $f_0>0$,
+$t=N/f_0$ has units of time. A ratio $R_a/R_b$ of commensurable rates
+is dimensionless, not a duration; conversion requires a reference unit.
+The clock model and operational calibration are additional assumptions.
 
-Within MACHWERK, time is a
-\textbf{derived ordering relation}
-between process rates.
-
-\subsection{Formal Role}
-
-Time emerges from the comparison of relational changes
-within a stable projection domain.
-
-There is no global time variable in $\mathcal{U}$.
-
-\subsection{Local Validity}
-
-Temporal ordering exists only where:
-\begin{itemize}
-\item projection is injective
-\item relational change is uniquely comparable
-\end{itemize}
-
-\subsection{Boundary Behavior}
-
-At Schwarzgrenzen:
-\begin{itemize}
-\item temporal ordering becomes ambiguous
-\item continuation remains formal only
-\end{itemize}
-
-\subsection{Non-Assumptions}
-
-Time is not:
-\begin{itemize}
-\item universal
-\item continuous by necessity
-\item globally ordered
-\end{itemize}
+Fix a context, a partial projection $\Pi:D\to Y$, $D\subseteq\mathcal U$,
+and a statement $S:D\to Z$. Put $F(y)=\Pi^{-1}(\{y\})$.
+A projected statement exists uniquely on $\Pi(D)$ precisely when
+\[
+\Pi(u)=\Pi(v)\Longrightarrow S(u)=S(v)\quad(u,v\in D).
+\]
+Indeed, define $\bar S(y)=S(u)$ for any $u\in F(y)$.
+This establishes factorization, not full state reconstruction.
+For MACHWERK's stricter validity claim, additionally require the
+context's operation-closed $m_2\subseteq A_\Pi$ and the CRA conditions.

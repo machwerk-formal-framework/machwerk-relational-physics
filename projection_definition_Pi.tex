@@ -1,27 +1,41 @@
-\section{Projection $\Pi$}
+% Second-edition synchronized reference; canonical source: projection_definition.tex
+\section{Partial projection and fibers}
 
-A projection is a mapping from the relational space $\mathcal{U}$
-into a restricted computational domain.
-
+Fix a context $k$ specifying a relational model, reference structure,
+measurement conditions and permitted operations. An observation or projection
+is a partial map
 \[
-\Pi : \mathcal{U} \rightarrow m
+\Pi_k:D_k\longrightarrow Y_k,\qquad D_k\subseteq\mathcal U.
 \]
+Projection means a map, not necessarily a linear or idempotent operator.
+It may be injective or non-injective, and need not be onto $Y_k$.
+It is undefined on $\mathcal U\setminus D_k$.
 
-The projection $\Pi$ is, in general:
-\begin{itemize}
-    \item information-reducing,
-    \item context-dependent,
-    \item not necessarily injective,
-    \item not necessarily surjective.
-\end{itemize}
+The fiber at $y$ is
+\[
+F_k(y)=\{u\in D_k:\Pi_k(u)=y\}=\Pi_k^{-1}(\{y\}).
+\]
+Fibers are well-defined even for a non-injective map. A state is individually
+reconstructible exactly when its observed fiber has one element.
+The source is partitioned into
+\[
+ A_k=\{u\in D_k:|F_k(\Pi_k(u))|=1\},\quad
+ B_k=\{u\in D_k:|F_k(\Pi_k(u))|>1\},\quad
+ C_k=\mathcal U\setminus D_k.
+\]
+Undefined evaluation $C_k$ differs from ambiguity $B_k$.
 
-Projection is the formal mechanism by which
-relational structures become observable.
+For any defined quantity $q:D_k\to Z$, there exists exactly one
+$\bar q:\Pi_k(D_k)\to Z$ satisfying $q=\bar q\circ\Pi_k$ iff
+$q$ is constant on all fibers. Necessity follows by applying $\bar q$
+to equal observations. For sufficiency, define $\bar q(y)$ as the
+common value on the nonempty fiber of $y$.
+This also applies to predicates and is weaker than reconstructing
+the entire source state.
 
-No statement about physical reality is admissible
-without an explicit projection context.
-
-Different projections may yield identical observable results
-from distinct relational configurations.
-This loss of distinguishability is a structural property of $\Pi$,
-not of $\mathcal{U}$.
+The map $\Pi_k$ defines the equivalence relation
+$u\sim v$ iff $\Pi_k(u)=\Pi_k(v)$ on $D_k$.
+A refined observation $(\Pi_k,Q)$ on the common domain splits fibers;
+its actual discriminating power depends on $Q$ and its domain.
+Different contexts must be transferred by explicitly compatible maps,
+not by assuming numerical equality establishes identical referents.

@@ -1,11 +1,17 @@
 \section{Force as Constraint Effect}
 
-Force is not fundamental.
+In a Newtonian reference model, $\mathbf F=d\mathbf p/dt$
+requires a differentiable momentum trajectory and a specified time coordinate.
+A constraint $g(q)=0$ alone does not determine a force; an equation of motion,
+constraint prescription and necessary parameters must be supplied.
 
-Force appears when
-relational consistency
-is maintained under constraint.
-
-Observed forces represent
-projection-induced adjustments,
-not interactions transmitted through space.
+Fix a context, a partial projection $\Pi:D\to Y$, $D\subseteq\mathcal U$,
+and a statement $S:D\to Z$. Put $F(y)=\Pi^{-1}(\{y\})$.
+A projected statement exists uniquely on $\Pi(D)$ precisely when
+\[
+\Pi(u)=\Pi(v)\Longrightarrow S(u)=S(v)\quad(u,v\in D).
+\]
+Indeed, define $\bar S(y)=S(u)$ for any $u\in F(y)$.
+This establishes factorization, not full state reconstruction.
+For MACHWERK's stricter validity claim, additionally require the
+context's operation-closed $m_2\subseteq A_\Pi$ and the CRA conditions.

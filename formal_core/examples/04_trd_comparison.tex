@@ -1,85 +1,20 @@
 \section{Three-Reaction Dynamics as Comparison Tool}
 
-This application illustrates how Three-Reaction Dynamics (TRD)
-provides a minimal and stable comparison structure
-for physical statements.
-
-\subsection{Motivation}
-
-Pairwise comparisons of processes are structurally ambiguous.
-They cannot distinguish between intrinsic change
-and contextual rescaling.
-
-TRD introduces a third reference
-to stabilize relational assessment.
-
-\subsection{Setup}
-
-Let three distinguishable processes
-have rates
+Take three positive commensurable rates $R_1,R_2,R_3$ in one context.
+The oriented comparison edges are
 \[
-R_1,\; R_2,\; R_3.
+X_{12}=R_1/R_2,\quad X_{23}=R_2/R_3,\quad X_{31}=R_3/R_1.
 \]
-
-Only ratios are physically admissible:
-\[
-X_{ij} = \frac{R_i}{R_j}.
-\]
-
-\subsection{Closed Relational Structure}
-
-With three processes,
-the set of ratios
-\[
-\{X_{12}, X_{23}, X_{31}\}
-\]
-forms a closed comparison loop.
-
-This loop remains invariant under
-global rescaling
-\[
-R_i \mapsto \lambda R_i.
-\]
-
-\subsection{Stability Criterion}
-
-A relational statement is stable if
-all derived ratios remain consistent
-under reference exchange.
-
-TRD allows detection of:
-
-\begin{itemize}
-\item context shifts,
-\item hidden rescalings,
-\item incompatible model assumptions.
-\end{itemize}
-
-\subsection{Beyond Pairwise Logic}
-
-TRD does not describe dynamics in time.
-It describes consistency of comparison.
-
-It separates:
-
-\begin{itemize}
-\item process variation,
-\item reference variation,
-\item projection effects.
-\end{itemize}
-
-\subsection{Relation to Boundary Regions}
-
-Near black boundaries,
-pairwise relations lose interpretability.
-
-TRD remains applicable
-because it does not require
-unique inverse reconstruction.
-
-\subsection{Result}
-
-TRD is the minimal formal mechanism
-for comparing physical statements
-without introducing absolute quantities
-or ontological commitments.
+They are invariant under a common rescaling $R_i\mapsto\lambda R_i$,
+$\lambda>0$, and satisfy $X_{12}X_{23}X_{31}=1$.
+This is an algebraic identity: only two edge ratios are independent coordinates.
+A triangle is the smallest simple closed comparison cycle.
+For three separately obtained positive edge observations $q_{ij}$,
+the residual $q_{12}q_{23}q_{31}-1$ tests cycle consistency
+(with a declared uncertainty model for measured data).
+If a third edge is calculated from the first two, the test is tautological.
+For a connected graph of positive ratios, vertex rates exist up to a common
+scale exactly when every oriented cycle product (inverting reversed edges) is one.
+Choose a root rate and transport along paths; cycle closure ensures path independence.
+Neither cycle closure nor scaling invariance alone establishes CRA,
+causation, physical dynamics, absolute scale, or membership in $m_2$.

@@ -1,25 +1,41 @@
-\section{Projection}
+% Second-edition synchronized reference; canonical source: projection_definition.tex
+\section{Partial projection and fibers}
 
-Let $\mathcal{U}$ denote the relational reference space.
-
-A projection is a mapping
+Fix a context $k$ specifying a relational model, reference structure,
+measurement conditions and permitted operations. An observation or projection
+is a partial map
 \[
-\Pi : \mathcal{U} \rightarrow \mathcal{M}
+\Pi_k:D_k\longrightarrow Y_k,\qquad D_k\subseteq\mathcal U.
 \]
-into an observable calculation space $\mathcal{M}$.
+Projection means a map, not necessarily a linear or idempotent operator.
+It may be injective or non-injective, and need not be onto $Y_k$.
+It is undefined on $\mathcal U\setminus D_k$.
 
-The projection $\Pi$ is not assumed to be injective,
-surjective, or information-preserving.
-
-Distinct relational states
+The fiber at $y$ is
 \[
-u_1, u_2 \in \mathcal{U}
+F_k(y)=\{u\in D_k:\Pi_k(u)=y\}=\Pi_k^{-1}(\{y\}).
 \]
-may satisfy
+Fibers are well-defined even for a non-injective map. A state is individually
+reconstructible exactly when its observed fiber has one element.
+The source is partitioned into
 \[
-\Pi(u_1) = \Pi(u_2)
+ A_k=\{u\in D_k:|F_k(\Pi_k(u))|=1\},\quad
+ B_k=\{u\in D_k:|F_k(\Pi_k(u))|>1\},\quad
+ C_k=\mathcal U\setminus D_k.
 \]
-without implying equivalence in $\mathcal{U}$.
+Undefined evaluation $C_k$ differs from ambiguity $B_k$.
 
-Projection reduces relational degrees of freedom.
-All observable structure arises from this reduction.
+For any defined quantity $q:D_k\to Z$, there exists exactly one
+$\bar q:\Pi_k(D_k)\to Z$ satisfying $q=\bar q\circ\Pi_k$ iff
+$q$ is constant on all fibers. Necessity follows by applying $\bar q$
+to equal observations. For sufficiency, define $\bar q(y)$ as the
+common value on the nonempty fiber of $y$.
+This also applies to predicates and is weaker than reconstructing
+the entire source state.
+
+The map $\Pi_k$ defines the equivalence relation
+$u\sim v$ iff $\Pi_k(u)=\Pi_k(v)$ on $D_k$.
+A refined observation $(\Pi_k,Q)$ on the common domain splits fibers;
+its actual discriminating power depends on $Q$ and its domain.
+Different contexts must be transferred by explicitly compatible maps,
+not by assuming numerical equality establishes identical referents.

@@ -1,57 +1,18 @@
 \section{Mass Origin Test}
 
-This test examines whether mass-like quantities
-can be treated as intrinsic properties
-or must be regarded as projection-dependent relational quantities.
-
-\subsection{Setup}
-
-Let
+Fix a context, a partial projection $\Pi:D\to Y$, $D\subseteq\mathcal U$,
+and a statement $S:D\to Z$. Put $F(y)=\Pi^{-1}(\{y\})$.
+A projected statement exists uniquely on $\Pi(D)$ precisely when
 \[
-\Pi : \mathcal{U} \rightarrow m_2
+\Pi(u)=\Pi(v)\Longrightarrow S(u)=S(v)\quad(u,v\in D).
 \]
-be an injective projection within a stable domain.
+Indeed, define $\bar S(y)=S(u)$ for any $u\in F(y)$.
+This establishes factorization, not full state reconstruction.
+For MACHWERK's stricter validity claim, additionally require the
+context's operation-closed $m_2\subseteq A_\Pi$ and the CRA conditions.
 
-Assume a relational configuration $u \in \mathcal{U}$
-associated with a mass parameter $m(u)$.
-
-\subsection{Projection Dependence}
-
-Mass is observable only through relational effects
-within $m_2$.
-
-If distinct relational configurations
-\[
-u_1 \neq u_2
-\]
-satisfy
-\[
-\Pi(u_1) = \Pi(u_2),
-\]
-then any intrinsic mass assignment must satisfy
-\[
-m(u_1) = m(u_2)
-\]
-to remain admissible.
-
-\subsection{Boundary Behavior}
-
-At or beyond the black boundary $\Sigma$,
-multiple relational configurations
-collapse into identical observable states.
-
-Mass values that distinguish such configurations
-are not projection-invariant.
-
-\subsection{Result}
-
-Mass is admissible only as a relationally stabilized quantity
-within injective projection domains.
-
-Intrinsic mass definitions beyond $m_2$
-are formally definable but physically inadmissible.
-
-\subsection{Conclusion}
-
-This test enforces mass as a derived relational quantity,
-not as an ontological primitive.
+In a Newtonian constant-mass scalar experiment with nonzero acceleration
+and known net force, $m=F/a$. Two models with equal inferred $m$ may
+differ in internal structure. The mass query factors through an
+observation of $(F,a)$; the internal structure need not.
+This observation does not settle whether mass is ontologically primitive.

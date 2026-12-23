@@ -1,115 +1,19 @@
 \section{Time as a Derived Quantity}
 
-\subsection{Problem Class}
+\emph{Legacy companion: retained at its original path; see \texttt{01\_time\_and\_projection.tex} for the primary demonstration.}
 
-Time is traditionally treated as a fundamental dimension
-with universal ordering and metric structure.
+Given a count $N$ and a calibrated constant frequency $f_0>0$,
+$t=N/f_0$ has units of time. A ratio $R_a/R_b$ of commensurable rates
+is dimensionless, not a duration; conversion requires a reference unit.
+The clock model and operational calibration are additional assumptions.
 
-Within the MACHWERK framework,
-time is not fundamental.
-
-Time is a derived relational construct.
-
-\subsection{Absence of Time in $\mathcal{U}$}
-
-The relational full space $\mathcal{U}$ contains:
-
-\begin{itemize}
-\item no global time parameter
-\item no universal ordering
-\item no intrinsic temporal metric
-\end{itemize}
-
-Relations in $\mathcal{U}$ are atemporal.
-They do not evolve.
-They are compared.
-
-\subsection{Emergence via Process Comparison}
-
-Let
+Fix a context, a partial projection $\Pi:D\to Y$, $D\subseteq\mathcal U$,
+and a statement $S:D\to Z$. Put $F(y)=\Pi^{-1}(\{y\})$.
+A projected statement exists uniquely on $\Pi(D)$ precisely when
 \[
-\Pi_t : \mathcal{U} \rightarrow m_2
+\Pi(u)=\Pi(v)\Longrightarrow S(u)=S(v)\quad(u,v\in D).
 \]
-be a projection into a domain where
-stable rate comparisons exist.
-
-Time emerges as an ordering parameter
-derived from ratios of process rates:
-\[
-t \sim \frac{R_i}{R_j}
-\]
-
-Time measures relational change,
-not absolute flow.
-
-\subsection{Relational Ordering}
-
-Temporal ordering is valid only within
-a fixed projection context.
-
-Two relational configurations
-\[
-u_1, u_2 \in \mathcal{U}
-\]
-may admit an ordering under $\Pi_t$,
-even though no ordering exists in $\mathcal{U}$ itself.
-
-Causality is therefore projection-relative.
-
-\subsection{Local Validity}
-
-Time is locally well-defined
-only where process ratios remain stable.
-
-Different projection domains
-may induce incompatible time parameters
-without contradiction.
-
-This formally accommodates:
-
-\begin{itemize}
-\item time dilation
-\item relativistic simultaneity loss
-\item observer-dependent temporal order
-\end{itemize}
-
-without introducing paradoxes.
-
-\subsection{Black Boundary for Time}
-
-Define
-\[
-\Sigma_t := \{ u \in \mathcal{U} \mid \Pi_t \text{ is non-injective} \}
-\]
-
-Beyond $\Sigma_t$:
-
-\begin{itemize}
-\item process relations remain consistent
-\item temporal ordering becomes ambiguous
-\item time-based interpretation fails
-\end{itemize}
-
-Equations may still be extended,
-but temporal meaning is no longer admissible.
-
-\subsection{CRA Constraint}
-
-A time-related statement $S(t)$ is admissible
-only if it depends exclusively on projected
-process ratios and remains invariant
-under substitutions preserving $\Pi_t$.
-
-Statements assuming absolute or global time
-violate CRA.
-
-\subsection{Formal Conclusion}
-
-Time in MACHWERK is not a primitive dimension.
-
-It is a projection-dependent ordering parameter
-emerging from relational process comparison.
-
-Beyond its black boundary,
-time remains formally calculable
-but loses physical interpretability.
+Indeed, define $\bar S(y)=S(u)$ for any $u\in F(y)$.
+This establishes factorization, not full state reconstruction.
+For MACHWERK's stricter validity claim, additionally require the
+context's operation-closed $m_2\subseteq A_\Pi$ and the CRA conditions.

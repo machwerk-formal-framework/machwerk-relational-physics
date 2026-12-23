@@ -1,27 +1,21 @@
-\section{Processes and Rates}
+\section{Processes, rates and calibrated quantities}
 
-A \textbf{process} is defined as a distinguishable, repeatable activity
-without assumed spatial location, temporal duration, or carrier.
+Distinguishable comparison carriers $R_i>0$ in a quotient realization
+are represented by positive numbers of compatible type in a fixed context.
+Let $X_{ij}=R_i/R_j$. A common rescaling leaves all ratios invariant,
+so the ratios alone cannot determine the common absolute scale.
 
-Processes are not objects and do not possess intrinsic properties.
-They are only identifiable through their relations to other processes.
+A completed TRD unit includes at least three distinct comparison
+edges in a simple cycle; the triangle has $X_{12}X_{23}=X_{13}$.
+A single edge is a comparison, not a completed TRD.
+A quantity derived from the network has an explicitly defined output
+$\widehat q=f_q(Q_{\mathcal N}(u))$ and, for dimensional quantities,
+$q=q_0\widehat q$ with an independently specified calibrated reference
+$q_0$. Neither $f_q$ nor the absolute reference follows from ratio closure.
 
-Each process $P_i$ is associated with a process rate $R_i$.
-
-The rate $R_i$:
-\begin{itemize}
-    \item has no absolute scale,
-    \item is not directly observable,
-    \item has no physical meaning in isolation.
-\end{itemize}
-
-Only ratios of process rates carry physical significance.
-
-\[
-X_{ij} := \frac{R_i}{R_j}
-\]
-
-All physically interpretable quantities in the framework
-are constructed exclusively from such relational ratios.
-
-Absolute values of $R_i$ are formally undefined and physically meaningless.
+Operations or dynamics are extra data. A discrete sequence or a smooth
+path requires its own ordering or parametrization. The ratio of derivatives
+$dX/dN_R$ is invariant under regular reparametrizations where the reference
+derivative is nonzero, but does not by itself identify a physical clock
+or mass. The supplied comparison types, calibration and validity domain
+must be checked in each application.

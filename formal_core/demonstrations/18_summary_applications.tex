@@ -1,18 +1,20 @@
 \section{Summary of Applications}
 
-All applications in this directory demonstrate:
+Fix a context, a partial projection $\Pi:D\to Y$, $D\subseteq\mathcal U$,
+and a statement $S:D\to Z$. Put $F(y)=\Pi^{-1}(\{y\})$.
+A projected statement exists uniquely on $\Pi(D)$ precisely when
+\[
+\Pi(u)=\Pi(v)\Longrightarrow S(u)=S(v)\quad(u,v\in D).
+\]
+Indeed, define $\bar S(y)=S(u)$ for any $u\in F(y)$.
+This establishes factorization, not full state reconstruction.
+For MACHWERK's stricter validity claim, additionally require the
+context's operation-closed $m_2\subseteq A_\Pi$ and the CRA conditions.
 
-\begin{itemize}
-\item physics emerges via projection
-\item quantities are relational, not intrinsic
-\item limits are structural, not mysterious
-\item CRA enforces physical admissibility
-\end{itemize}
-
-No application introduces new ontology.
-
-All calculations remain valid
-even when interpretation ceases.
-
-This is the operational power
-of the MACHWERK framework.
+For specified partial operations $T_i$ on $\mathcal U$, set
+\[
+\mathcal F(S)=\{u\in A_\Pi:\text{all }T_i(u)\text{ are defined and belong to }S\}.
+\]
+Then $m_2=\nu\mathcal F=\bigcap_{n\ge0}S_n$, where $S_0=A_\Pi$
+and $S_{n+1}=\mathcal F(S_n)$. This greatest fixed point is a set,
+not a set of stationary individual states. It may be empty.

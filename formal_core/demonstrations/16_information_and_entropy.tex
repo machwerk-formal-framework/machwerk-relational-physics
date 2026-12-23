@@ -1,35 +1,19 @@
 \section{Information and Entropy}
 
-\subsection{Information in MACHWERK}
+For a finite fiber $F(y)$ of size $n>0$, a uniform conditional
+distribution has Shannon entropy $H=\log_2 n$ bits.
+For a nonuniform distribution $p_i$, $H=-\sum_i p_i\log_2 p_i$
+with $0\log_2 0=0$; its value is not determined by the fiber cardinality alone.
+Entropy of quantum density operators or thermodynamic entropy requires
+its own definition and assumptions.
 
-Information is relational distinguishability.
-
-There are no bits in $\mathcal{U}$,
-only distinguishable relations.
-
-\subsection{Entropy Emergence}
-
-Entropy arises from projection
-as loss of relational distinguishability.
-
+Fix a context, a partial projection $\Pi:D\to Y$, $D\subseteq\mathcal U$,
+and a statement $S:D\to Z$. Put $F(y)=\Pi^{-1}(\{y\})$.
+A projected statement exists uniquely on $\Pi(D)$ precisely when
 \[
-S \sim \log |\Pi^{-1}(m_2)|
+\Pi(u)=\Pi(v)\Longrightarrow S(u)=S(v)\quad(u,v\in D).
 \]
-
-\subsection{No Fundamental Disorder}
-
-Entropy does not measure chaos.
-It measures projection collapse.
-
-\subsection{Black Boundary}
-
-At the entropy black boundary,
-all distinguishability collapses.
-
-Entropy remains definable,
-but interpretation ends.
-
-\subsection{Conclusion}
-
-Entropy is a projection statistic,
-not a property of reality.
+Indeed, define $\bar S(y)=S(u)$ for any $u\in F(y)$.
+This establishes factorization, not full state reconstruction.
+For MACHWERK's stricter validity claim, additionally require the
+context's operation-closed $m_2\subseteq A_\Pi$ and the CRA conditions.

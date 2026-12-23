@@ -1,28 +1,27 @@
-\section{Injectivity and Inverse Mapping}
+% Second-edition synchronized reference; canonical source: injectivity_and_invertibility.tex
+\section{Injectivity, inverse maps, and identifiability}
 
-A projection $\Pi$ is injective on a domain $D \subseteq \mathcal{U}$
-if and only if
-
+For $\Pi:D\to Y$ and $E\subseteq D$, the restriction $\Pi|_E$ is injective
+iff
 \[
-\forall u_1, u_2 \in D :
-\Pi(u_1) = \Pi(u_2) \Rightarrow u_1 = u_2
+\forall u,v\in E:\ \Pi(u)=\Pi(v)\Rightarrow u=v.
 \]
+It then has a unique inverse $\Pi(E)\to E$. This restricted inverse does
+not imply that the original fiber in $D$ is a singleton: an alternative
+preimage may lie in $D\setminus E$. Excluding it requires a justified
+restriction of the source model, not a choice made after observing $y$.
 
-Injectivity guarantees distinguishability of relational states
-after projection.
+The inverse-image set $F(y)=\Pi^{-1}(\{y\})$ always exists as a set
+(possibly empty). It is not in general an inverse function. An inverse
+on all of $Y$ additionally needs surjectivity.
 
-If $\Pi$ is injective on $D$,
-a unique inverse mapping exists:
+For $D=\{a,b,c\}$ with $\Pi(a)=\Pi(b)=0$, $\Pi(c)=1$,
+the fiber at $1$ is a singleton although $\Pi$ is not injective on $D$.
+The restriction to $E=\{a,c\}$ is injective, but the observation $0$ does
+not determine $a$ if $b$ remains admissible in the original model.
 
-\[
-\Pi^{-1} : \Pi(D) \rightarrow D
-\]
-
-If injectivity fails,
-$\Pi^{-1}$ is not well-defined.
-
-Loss of injectivity does not invalidate formal computation,
-but destroys physical reconstructability.
-
-Injectivity is therefore a local property of projection,
-not a global property of the relational space.
+A particular predicate or quantity can remain determined on multi-element
+fibers if constant on them. Non-injectivity is therefore neither a
+physical singularity nor proof that every observable is indeterminate.
+No topology is assumed, so an injective restriction is not automatically
+a locally invertible differentiable or continuous map.

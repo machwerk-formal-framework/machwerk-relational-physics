@@ -1,62 +1,17 @@
 \section{Momentum as a Relational Gradient}
 
-\subsection{Problem Class}
+In a Newtonian constant-mass reference model, $\mathbf p=m\mathbf v$;
+in the relativistic free-particle model, $\mathbf p=\gamma m\mathbf v$ with
+$\gamma=(1-|\mathbf v|^2/c^2)^{-1/2}$ and $|\mathbf v|<c$.
+A scalar rate gradient does not define momentum without further structure.
 
-Momentum is traditionally defined
-as mass times velocity.
-
-Within MACHWERK,
-neither mass nor velocity are fundamental.
-
-\subsection{Absence in $\mathcal{U}$}
-
-The relational space $\mathcal{U}$ contains:
-
-\begin{itemize}
-\item no trajectories
-\item no velocities
-\item no inertial frames
-\end{itemize}
-
-Momentum does not exist at the relational level.
-
-\subsection{Projection Definition}
-
-Let
+Fix a context, a partial projection $\Pi:D\to Y$, $D\subseteq\mathcal U$,
+and a statement $S:D\to Z$. Put $F(y)=\Pi^{-1}(\{y\})$.
+A projected statement exists uniquely on $\Pi(D)$ precisely when
 \[
-\Pi_p : \mathcal{U} \rightarrow m_2
+\Pi(u)=\Pi(v)\Longrightarrow S(u)=S(v)\quad(u,v\in D).
 \]
-be a projection introducing ordered comparison
-between relational states.
-
-Momentum emerges as a gradient:
-\[
-p \sim \frac{\Delta R}{\Delta \lambda}
-\]
-
-It measures directional change
-of relational configurations.
-
-\subsection{Interpretation}
-
-Momentum is not motion.
-It is relational asymmetry
-under ordered comparison.
-
-\subsection{Black Boundary}
-
-At the momentum black boundary,
-directional distinctions collapse.
-Momentum remains computable
-but loses reconstructive meaning.
-
-\subsection{CRA Constraint}
-
-Only momentum expressions invariant
-under non-injective substitution
-are physically admissible.
-
-\subsection{Conclusion}
-
-Momentum is a projected relational gradient,
-not an intrinsic property of objects.
+Indeed, define $\bar S(y)=S(u)$ for any $u\in F(y)$.
+This establishes factorization, not full state reconstruction.
+For MACHWERK's stricter validity claim, additionally require the
+context's operation-closed $m_2\subseteq A_\Pi$ and the CRA conditions.

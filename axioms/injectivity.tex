@@ -1,21 +1,27 @@
-\section{Injectivity}
+% Second-edition synchronized reference; canonical source: injectivity_and_invertibility.tex
+\section{Injectivity, inverse maps, and identifiability}
 
-A projection
+For $\Pi:D\to Y$ and $E\subseteq D$, the restriction $\Pi|_E$ is injective
+iff
 \[
-\Pi : \mathcal{U} \rightarrow \mathcal{M}
+\forall u,v\in E:\ \Pi(u)=\Pi(v)\Rightarrow u=v.
 \]
-is injective on a subset $\mathcal{U}_0 \subset \mathcal{U}$ if and only if
-\[
-\forall u_1, u_2 \in \mathcal{U}_0:
-\quad
-\Pi(u_1) = \Pi(u_2) \Rightarrow u_1 = u_2 .
-\]
+It then has a unique inverse $\Pi(E)\to E$. This restricted inverse does
+not imply that the original fiber in $D$ is a singleton: an alternative
+preimage may lie in $D\setminus E$. Excluding it requires a justified
+restriction of the source model, not a choice made after observing $y$.
 
-Injectivity guarantees that observable distinctions correspond
-to distinct relational configurations.
+The inverse-image set $F(y)=\Pi^{-1}(\{y\})$ always exists as a set
+(possibly empty). It is not in general an inverse function. An inverse
+on all of $Y$ additionally needs surjectivity.
 
-Loss of injectivity implies that multiple relational states
-collapse onto the same observable representation.
+For $D=\{a,b,c\}$ with $\Pi(a)=\Pi(b)=0$, $\Pi(c)=1$,
+the fiber at $1$ is a singleton although $\Pi$ is not injective on $D$.
+The restriction to $E=\{a,c\}$ is injective, but the observation $0$ does
+not determine $a$ if $b$ remains admissible in the original model.
 
-Injectivity is a local property.
-It may hold in one region of $\mathcal{U}$ and fail in another.
+A particular predicate or quantity can remain determined on multi-element
+fibers if constant on them. Non-injectivity is therefore neither a
+physical singularity nor proof that every observable is indeterminate.
+No topology is assumed, so an injective restriction is not automatically
+a locally invertible differentiable or continuous map.

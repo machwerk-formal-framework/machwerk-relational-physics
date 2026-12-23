@@ -1,29 +1,26 @@
-\section{Injectivity and Invertibility}
+\section{Injectivity, inverse maps, and identifiability}
 
-A projection $\Pi : \mathcal{U} \rightarrow m$ is injective
-on a subset $\mathcal{D} \subset \mathcal{U}$ if
+For $\Pi:D\to Y$ and $E\subseteq D$, the restriction $\Pi|_E$ is injective
+iff
 \[
-\forall u_1,u_2 \in \mathcal{D}:\quad
-\Pi(u_1)=\Pi(u_2) \Rightarrow u_1=u_2.
+\forall u,v\in E:\ \Pi(u)=\Pi(v)\Rightarrow u=v.
 \]
+It then has a unique inverse $\Pi(E)\to E$. This restricted inverse does
+not imply that the original fiber in $D$ is a singleton: an alternative
+preimage may lie in $D\setminus E$. Excluding it requires a justified
+restriction of the source model, not a choice made after observing $y$.
 
-Injectivity is not a global property.
-It is domain-dependent.
+The inverse-image set $F(y)=\Pi^{-1}(\{y\})$ always exists as a set
+(possibly empty). It is not in general an inverse function. An inverse
+on all of $Y$ additionally needs surjectivity.
 
-Only in injective regions does a formal inverse
-\[
-\Pi^{-1} : m \rightarrow \mathcal{U}
-\]
-exist.
+For $D=\{a,b,c\}$ with $\Pi(a)=\Pi(b)=0$, $\Pi(c)=1$,
+the fiber at $1$ is a singleton although $\Pi$ is not injective on $D$.
+The restriction to $E=\{a,c\}$ is injective, but the observation $0$ does
+not determine $a$ if $b$ remains admissible in the original model.
 
-Invertibility is therefore a local condition,
-not a structural feature of the model.
-
-Loss of injectivity implies that multiple relational states
-collapse into identical observable representations.
-
-This collapse does not indicate a physical singularity.
-It marks the limit of reconstructability.
-
-Physical meaning requires invertibility.
-Formal computation does not.
+A particular predicate or quantity can remain determined on multi-element
+fibers if constant on them. Non-injectivity is therefore neither a
+physical singularity nor proof that every observable is indeterminate.
+No topology is assumed, so an injective restriction is not automatically
+a locally invertible differentiable or continuous map.

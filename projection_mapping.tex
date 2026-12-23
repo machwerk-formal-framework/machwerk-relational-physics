@@ -1,27 +1,41 @@
-\section{Projection Mapping}
+% Second-edition synchronized reference; canonical source: projection_definition.tex
+\section{Partial projection and fibers}
 
-A projection is a formal mapping from the relational reference domain
-to an observable computation domain.
-
+Fix a context $k$ specifying a relational model, reference structure,
+measurement conditions and permitted operations. An observation or projection
+is a partial map
 \[
-\Pi : \mathcal{U} \rightarrow m
+\Pi_k:D_k\longrightarrow Y_k,\qquad D_k\subseteq\mathcal U.
 \]
+Projection means a map, not necessarily a linear or idempotent operator.
+It may be injective or non-injective, and need not be onto $Y_k$.
+It is undefined on $\mathcal U\setminus D_k$.
 
-A projection is not assumed to be injective.
-Distinct relational configurations may map to identical observable states.
+The fiber at $y$ is
+\[
+F_k(y)=\{u\in D_k:\Pi_k(u)=y\}=\Pi_k^{-1}(\{y\}).
+\]
+Fibers are well-defined even for a non-injective map. A state is individually
+reconstructible exactly when its observed fiber has one element.
+The source is partitioned into
+\[
+ A_k=\{u\in D_k:|F_k(\Pi_k(u))|=1\},\quad
+ B_k=\{u\in D_k:|F_k(\Pi_k(u))|>1\},\quad
+ C_k=\mathcal U\setminus D_k.
+\]
+Undefined evaluation $C_k$ differs from ambiguity $B_k$.
 
-Projection is generally:
-\begin{itemize}
-    \item information-reducing,
-    \item context-dependent,
-    \item locally but not globally invertible.
-\end{itemize}
+For any defined quantity $q:D_k\to Z$, there exists exactly one
+$\bar q:\Pi_k(D_k)\to Z$ satisfying $q=\bar q\circ\Pi_k$ iff
+$q$ is constant on all fibers. Necessity follows by applying $\bar q$
+to equal observations. For sufficiency, define $\bar q(y)$ as the
+common value on the nonempty fiber of $y$.
+This also applies to predicates and is weaker than reconstructing
+the entire source state.
 
-Physical observability is defined exclusively through projection.
-No observable quantity exists independently of a projection.
-
-The inverse mapping $\Pi^{-1}$ exists only on injective subdomains.
-Outside these domains, reconstruction of relational states is undefined.
-
-Loss of injectivity does not invalidate computation,
-but it removes physical interpretability.
+The map $\Pi_k$ defines the equivalence relation
+$u\sim v$ iff $\Pi_k(u)=\Pi_k(v)$ on $D_k$.
+A refined observation $(\Pi_k,Q)$ on the common domain splits fibers;
+its actual discriminating power depends on $Q$ and its domain.
+Different contexts must be transferred by explicitly compatible maps,
+not by assuming numerical equality establishes identical referents.

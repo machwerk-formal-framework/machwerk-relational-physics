@@ -1,65 +1,22 @@
 \section{Bell Admissibility Test}
 
-This test examines Bell-type correlation statements
-under non-injective projection.
+Bell tests concern conditional distributions $p(a,b\mid x,y)$ with
+measurement settings $x,y$ and outcomes $a,b\in\{-1,1\}$.
+A local hidden-variable model with setting-independent distribution has
+$E_{xy}=\int A_x(\lambda)B_y(\lambda)\,d\mu(\lambda)$ and
+$|E_{00}+E_{01}+E_{10}-E_{11}|\le2$.
+For deterministic assignments, the integrand is always $\pm2$;
+local stochastic models obey the bound by convexity.
+Injectivity of a projection is not a Bell assumption.
+A shared origin alone cannot account for Bell violations under those hypotheses.
 
-\subsection{Setup}
-
-Let
+Fix a context, a partial projection $\Pi:D\to Y$, $D\subseteq\mathcal U$,
+and a statement $S:D\to Z$. Put $F(y)=\Pi^{-1}(\{y\})$.
+A projected statement exists uniquely on $\Pi(D)$ precisely when
 \[
-\Pi : \mathcal{U} \rightarrow m_2
+\Pi(u)=\Pi(v)\Longrightarrow S(u)=S(v)\quad(u,v\in D).
 \]
-be a projection into an observable calculation domain.
-
-Assume two relational configurations
-\[
-u_1 \neq u_2 \in \mathcal{U}
-\]
-such that
-\[
-\Pi(u_1) = \Pi(u_2).
-\]
-
-These configurations lie within the black boundary
-\[
-u_1, u_2 \in \Sigma.
-\]
-
-\subsection{Bell-Type Statement}
-
-Consider a correlation statement
-\[
-C(u)
-\]
-that assigns measurement outcomes to underlying relational states.
-
-Standard Bell formulations implicitly assume
-that distinct underlying states correspond to distinct observables.
-
-\subsection{Admissibility Condition}
-
-Under the CRA axiom, a statement is physically admissible only if:
-\[
-\Pi(u_1) = \Pi(u_2)
-\;\Rightarrow\;
-C(u_1) = C(u_2).
-\]
-
-If the correlation depends on distinctions between
-$u_1$ and $u_2$ that are not observable in $m_2$,
-the statement is physically inadmissible.
-
-\subsection{Result}
-
-Bell-type statistical correlations remain formally valid.
-
-However, any statement asserting
-distinct physical realities for non-injectively projected states
-is inadmissible under CRA.
-
-\subsection{Conclusion}
-
-The test does not invalidate quantum statistics.
-
-It restricts the physical interpretation of correlations
-to projection-invariant relational content.
+Indeed, define $\bar S(y)=S(u)$ for any $u\in F(y)$.
+This establishes factorization, not full state reconstruction.
+For MACHWERK's stricter validity claim, additionally require the
+context's operation-closed $m_2\subseteq A_\Pi$ and the CRA conditions.

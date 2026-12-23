@@ -1,37 +1,18 @@
-# Physical Quantities and Derived Formulas
+# Quantities and reference formulas
 
-This directory defines how physical quantities arise
-within the MACHWERK framework.
+Read 01–07 sequentially: ratios, time, distance, mass, energy, force and constants. Formulae are conditional reference-model relations, not universal laws derived from the formal core.
 
-No quantity is treated as fundamental.
-All quantities are derived from relational structures
-and projection constraints.
+Reference: Stefan Schwarz, *MACHWERK*, second edition, 2026,
+[DOI 10.5281/zenodo.25557750](https://doi.org/10.5281/zenodo.25557750).
+These are readable LaTeX fragments, not executable proofs or experimental results.
 
-This section provides the formal bridge
-between the axiomatic core and calculable physics.
-
-Scope:
-
-- no new physical constants
-- no empirical fitting
-- no numerical simulation
-- no ontological assumptions
-
-All quantities are defined as:
-
-- ratios
-- densities
-- projection effects
-- consistency constraints
-
-This corresponds to the chapter
-"Physikalische Größen und Umrechnungen"
-in the book MACHWERK.
-
-The purpose of this section is:
-
-- to show how standard physical quantities emerge
-- to allow comparison with established formulas
-- to make the framework computationally usable
-
-Reading order is sequential.
+Use a context-specific partial map Pi: D → Y, D ⊆ U. Type O diagnoses
+ambiguous fibers; type P diagnoses missing definition. Types 1 and 2
+are one-sided start-zero and two-sided signed zero/phase diagnostics.
+m₂ is the greatest operation-closed subset of the singleton-fiber set,
+not the target space. Fiber-invariant statements may still factor through
+a non-injective map; this is weaker than unique reconstruction in m₂.
+CRA imposes common declared context, projection, domain and comparison
+structure. Δ₀ is a status marker, not a number. TRD uses a minimum
+three-edge closed comparison cycle; separately obtained edges can test
+closure, whereas derived ratios satisfy closure identically.

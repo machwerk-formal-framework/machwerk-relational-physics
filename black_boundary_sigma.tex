@@ -1,29 +1,60 @@
-\section{Black Boundary $\Sigma$}
+% Second-edition synchronized reference; canonical source: schwarzgrenze.tex
+\section{Four typed Schwarz boundaries}
 
-The black boundary $\Sigma$ is defined as the set of relational states
-for which the projection $\Pi$ loses injectivity.
+Fix the partial projection $\Pi:D\to Y$ on $\mathcal U$ and its fibers
+$F(y)$. The second edition distinguishes four diagnoses, not four
+mandatory geometric surfaces.
 
-Formally:
+\paragraph{Type 1: one-sided zero.}
+For a defined nonnegative evaluation $q:D_q\to[0,\infty)$ whose zero
+and positive values are attainable, define
 \[
-\Sigma := \{ u \in \mathcal{U} \mid \Pi \text{ is not injective at } u \}.
+ \Sigma_q^{(1)}=\{u\in D_q:q(u)=0\}.
+\]
+An initial zero is not compulsory for a model.
+
+\paragraph{Type 2: sign or phase boundary.}
+For a signed continuous evaluation $s:D_s\to\mathbb R$ on a
+specified topological domain, let $D_+=\{s>0\}$ and $D_-=\{s<0\}$.
+Then
+\[
+ \Sigma_s^{(2)}=s^{-1}(\{0\})\cap\overline{D_+}\cap\overline{D_-}.
+\]
+Closures are relative to the defined domain. An explicitly specified
+discrete transition relation can replace this continuity construction.
+For phases, choose a local signed phase coordinate or a defined transition;
+do not infer a defined phase at a zero-amplitude state.
+
+\paragraph{Type O: open projection (ambiguity).}
+\[
+ \Sigma_\Pi^{(O)}=\{u\in D:|F(\Pi(u))|>1\}.
 \]
 
-$\Sigma$ is not an object, not a horizon, and not a physical entity.
+\paragraph{Type P: closed projection (undefined evaluation).}
+\[
+ \Sigma_\Pi^{(P)}=\mathcal U\setminus D.
+\]
+Type P is not a zero value. Type O is not the same as type P.
+Their union is a projection-related diagnostic, not necessarily a
+topological boundary and not automatically equal to the boundary of $m_2$.
 
-It is a structural marker indicating the transition from
-invertible to non-invertible projection.
+\paragraph{Combination and invariance.}
+Typed sets can be combined on appropriately transported common domains.
+A state can satisfy more than one type. If $g$ and $h$ are bijections
+of source and target and $\Pi'\circ g=h\circ\Pi$ on the transported domain,
+then $F'(h(y))=g(F(y))$ and types O and P are transported by $g$.
+Positive rescaling of the nonnegative and signed evaluations preserves
+the respective zero sets; type 2 additionally requires transport of
+the topology or specified transition relation. A reversal can interchange
+the two sides. This is structural covariance, not a proof of universal
+scale invariance.
 
-Crossing $\Sigma$ does not invalidate calculations.
-It invalidates physical reconstruction.
-
-Beyond $\Sigma$, multiple relational configurations
-correspond to identical observable states.
-
-The black boundary therefore separates
-\begin{itemize}
-    \item physically interpretable domains,
-    \item from formally admissible extensions.
-\end{itemize}
-
-$\Sigma$ is model-dependent and may shift
-with changes in resolution, observability, or projection structure.
+\paragraph{Dimensional example.}
+Use the tagged union of $X=\mathbb R^2$ and $Y=\mathbb R^3$ solely as
+a comparison example. The embedding $i(x,y)=(x,y,0)$ supplies a new
+coordinate equal to zero; $z$ is absent on $X$ itself (type P).
+Projection $\pi(x,y,z)=(x,y)$ has fibers $\{(x,y,z):z\in\mathbb R\}$,
+so all source points in $Y$ have type O. On $Y$, $|z|=0$ is type 1
+and $z=0$ is type 2. They coincide as sets here but have different
+semantics. A slice and a projection are separate operations.
+No ambient Euclidean container is assumed by the general formalism.

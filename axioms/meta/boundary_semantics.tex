@@ -1,29 +1,60 @@
-\section{Boundary Semantics}
+% Second-edition synchronized reference; canonical source: schwarzgrenze.tex
+\section{Four typed Schwarz boundaries}
 
-Crossing a projection boundary does not invalidate
-a computation.
+Fix the partial projection $\Pi:D\to Y$ on $\mathcal U$ and its fibers
+$F(y)$. The second edition distinguishes four diagnoses, not four
+mandatory geometric surfaces.
 
-Let $r \in \mathcal{U}$ be a relational configuration
-such that
+\paragraph{Type 1: one-sided zero.}
+For a defined nonnegative evaluation $q:D_q\to[0,\infty)$ whose zero
+and positive values are attainable, define
 \[
-r \notin m_2
+ \Sigma_q^{(1)}=\{u\in D_q:q(u)=0\}.
 \]
-due to loss of injectivity of $\Pi$.
+An initial zero is not compulsory for a model.
 
-Then the expression involving $r$ remains:
-\begin{itemize}
-    \item mathematically well-formed,
-    \item logically consistent,
-    \item physically non-interpretable.
-\end{itemize}
+\paragraph{Type 2: sign or phase boundary.}
+For a signed continuous evaluation $s:D_s\to\mathbb R$ on a
+specified topological domain, let $D_+=\{s>0\}$ and $D_-=\{s<0\}$.
+Then
+\[
+ \Sigma_s^{(2)}=s^{-1}(\{0\})\cap\overline{D_+}\cap\overline{D_-}.
+\]
+Closures are relative to the defined domain. An explicitly specified
+discrete transition relation can replace this continuity construction.
+For phases, choose a local signed phase coordinate or a defined transition;
+do not infer a defined phase at a zero-amplitude state.
 
-The Schwarzgrenze $\Sigma$ therefore marks
-not a breakdown of formal reasoning,
-but a transition in semantic status.
+\paragraph{Type O: open projection (ambiguity).}
+\[
+ \Sigma_\Pi^{(O)}=\{u\in D:|F(\Pi(u))|>1\}.
+\]
 
-Physical meaning is restricted to $m_2$.
-Formal continuation beyond $\Sigma$
-is permitted but explicitly marked
-as non-physical.
+\paragraph{Type P: closed projection (undefined evaluation).}
+\[
+ \Sigma_\Pi^{(P)}=\mathcal U\setminus D.
+\]
+Type P is not a zero value. Type O is not the same as type P.
+Their union is a projection-related diagnostic, not necessarily a
+topological boundary and not automatically equal to the boundary of $m_2$.
 
-This distinction is structural and non-negotiable.
+\paragraph{Combination and invariance.}
+Typed sets can be combined on appropriately transported common domains.
+A state can satisfy more than one type. If $g$ and $h$ are bijections
+of source and target and $\Pi'\circ g=h\circ\Pi$ on the transported domain,
+then $F'(h(y))=g(F(y))$ and types O and P are transported by $g$.
+Positive rescaling of the nonnegative and signed evaluations preserves
+the respective zero sets; type 2 additionally requires transport of
+the topology or specified transition relation. A reversal can interchange
+the two sides. This is structural covariance, not a proof of universal
+scale invariance.
+
+\paragraph{Dimensional example.}
+Use the tagged union of $X=\mathbb R^2$ and $Y=\mathbb R^3$ solely as
+a comparison example. The embedding $i(x,y)=(x,y,0)$ supplies a new
+coordinate equal to zero; $z$ is absent on $X$ itself (type P).
+Projection $\pi(x,y,z)=(x,y)$ has fibers $\{(x,y,z):z\in\mathbb R\}$,
+so all source points in $Y$ have type O. On $Y$, $|z|=0$ is type 1
+and $z=0$ is type 2. They coincide as sets here but have different
+semantics. A slice and a projection are separate operations.
+No ambient Euclidean container is assumed by the general formalism.

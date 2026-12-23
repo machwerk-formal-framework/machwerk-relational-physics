@@ -1,43 +1,20 @@
 \section{Minimal TRD Comparison}
 
-Let three distinguishable process rates be given:
+Take three positive commensurable rates $R_1,R_2,R_3$ in one context.
+The oriented comparison edges are
 \[
-R_1,\; R_2,\; R_3
+X_{12}=R_1/R_2,\quad X_{23}=R_2/R_3,\quad X_{31}=R_3/R_1.
 \]
-
-Define relational ratios:
-\[
-X_{12} = \frac{R_1}{R_2}, \quad
-X_{23} = \frac{R_2}{R_3}, \quad
-X_{31} = \frac{R_3}{R_1}
-\]
-
-These ratios satisfy:
-\[
-X_{12} \cdot X_{23} \cdot X_{31} = 1
-\]
-
-\subsection*{Admissibility}
-
-The comparison is admissible because:
-\begin{itemize}
-    \item at least three relational quantities are involved,
-    \item all quantities are ratios of process rates,
-    \item the statement is invariant under global rescaling.
-\end{itemize}
-
-\subsection*{CRA Check}
-
-Let
-\[
-\mathcal{R} = \{X_{12}, X_{23}, X_{31}\}
-\]
-
-If
-\[
-\forall X_{ij} \in \mathcal{R}:\quad X_{ij} \in m_2
-\]
-then the statement is physically admissible.
-
-No absolute rate appears.
-No external reference is required.
+They are invariant under a common rescaling $R_i\mapsto\lambda R_i$,
+$\lambda>0$, and satisfy $X_{12}X_{23}X_{31}=1$.
+This is an algebraic identity: only two edge ratios are independent coordinates.
+A triangle is the smallest simple closed comparison cycle.
+For three separately obtained positive edge observations $q_{ij}$,
+the residual $q_{12}q_{23}q_{31}-1$ tests cycle consistency
+(with a declared uncertainty model for measured data).
+If a third edge is calculated from the first two, the test is tautological.
+For a connected graph of positive ratios, vertex rates exist up to a common
+scale exactly when every oriented cycle product (inverting reversed edges) is one.
+Choose a root rate and transport along paths; cycle closure ensures path independence.
+Neither cycle closure nor scaling invariance alone establishes CRA,
+causation, physical dynamics, absolute scale, or membership in $m_2$.

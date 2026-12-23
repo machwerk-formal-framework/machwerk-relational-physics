@@ -1,58 +1,18 @@
 \section{Injectivity Breakdown}
 
-This application demonstrates the explicit breakdown of injectivity
-under a projection from the relational reference space into an observable
-calculation domain.
-
-\subsection{Setup}
-
-Let
+Let $\Pi:D\to Y$ with $D\subseteq\mathcal U$. Write
+$F(y)=\Pi^{-1}(\{y\})$ and
 \[
-\Pi : \mathcal{U} \rightarrow m_2
+A_\Pi=\{u\in D:|F(\Pi(u))|=1\},\qquad
+B_\Pi=\{u\in D:|F(\Pi(u))|>1\}.
 \]
-be a projection from the relational full space $\mathcal{U}$ into a
-stable observable domain $m_2$.
+The projection-open boundary is $\Sigma^{(O)}_\Pi=B_\Pi$;
+the projection-closed boundary is $\Sigma^{(P)}_\Pi=\mathcal U\setminus D$.
+Neither is necessarily a topological boundary.
 
-Assume two distinct relational configurations
-\[
-u_1 \neq u_2 \in \mathcal{U}
-\]
-
-\subsection{Projection Result}
-
-Despite being distinct in $\mathcal{U}$, the projection yields
-\[
-\Pi(u_1) = \Pi(u_2)
-\]
-
-This equality is not the result of approximation or measurement error,
-but a structural property of the projection.
-
-\subsection{Injectivity Loss}
-
-By definition, injectivity requires
-\[
-\forall u_1 \neq u_2:\ \Pi(u_1) \neq \Pi(u_2)
-\]
-
-This condition is violated.
-
-Therefore, $\Pi$ is non-injective on the subset
-\[
-\Sigma \subset \mathcal{U}
-\]
-
-\subsection{Consequence}
-
-Within $\Sigma$, observable states in $m_2$ no longer uniquely identify
-their relational origin.
-
-Any statement depending on a distinction between $u_1$ and $u_2$
-cannot be physically admissible, even if it is mathematically well-defined.
-
-\subsection{Classification}
-
-This situation defines a Schwarzgrenze.
-
-No physical inconsistency occurs.
-Only interpretative uniqueness is lost.
+For $\Pi(x)=x^2$ on $D=\mathcal U=\mathbb R$,
+$F(0)=\{0\}$ and $F(y)=\{-\sqrt y,\sqrt y\}$ for $y>0$.
+Thus $A_\Pi=\{0\}$ and $B_\Pi=\mathbb R\setminus\{0\}$.
+Local injectivity at $x\ne0$ does not imply a globally unique inverse.
+Restricting to $x\ge0$ changes the declared model domain; it does not
+resolve ambiguity in the original domain.

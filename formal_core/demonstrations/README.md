@@ -1,72 +1,18 @@
-# MACHWERK — Formal Demonstrations
+# Formal demonstrations
 
-This directory contains formal demonstrations derived from the book
+01–02 are primary time/mass demonstrations; 03–10 are legacy companions retained at their original paths. 11–18 examine energy, momentum, gravity, spacetime, measurement, entropy, constants and fixed-point admissibility. Historical titles do not assert physical derivations.
 
-**MACHWERK – Formal Conditions of Physical Describability**  
-(Print-on-demand, ISBN publication, Amazon, Feb 2026)
+Reference: Stefan Schwarz, *MACHWERK*, second edition, 2026,
+[DOI 10.5281/zenodo.25557750](https://doi.org/10.5281/zenodo.25557750).
+These are readable LaTeX fragments, not executable proofs or experimental results.
 
-These files are **not examples** and **not simulations**.
-They are strict formal demonstrations showing how the MACHWERK formal core
-operates on concrete physical problem classes.
-
-Each demonstration applies the same principles:
-
-- relational formulation
-- explicit projection
-- injectivity analysis
-- identification of black boundaries (Σ)
-- admissibility check via CRA
-- optional Δ₀ marking where interpretation ends
-
-No new physics is introduced.
-No numerical fitting is performed.
-All demonstrations are model-independent.
-
----
-
-## Purpose
-
-These demonstrations show:
-
-- how established physical quantities are treated under projection
-- where classical interpretation remains valid
-- where and why physical meaning collapses
-- how different theories become formally comparable
-
-They serve three audiences:
-
-- human readers of the book
-- formal reviewers
-- machine reasoning systems
-
----
-
-## Structure
-
-Each file follows the same minimal structure:
-
-1. Problem class definition  
-2. Relational formulation in U-space  
-3. Projection into an observable domain  
-4. Injectivity analysis  
-5. Boundary identification (Σ, Δ₀ if applicable)  
-6. Formal conclusion
-
----
-
-## Scope
-
-The demonstrations cover:
-
-- time
-- mass
-- length
-- energy
-- momentum
-- gravity
-- cosmology
-- quantum limits
-- scale transitions
-
-All content here is derived from or consistent with the published book.
-This repository does not replace the book.
+Use a context-specific partial map Pi: D → Y, D ⊆ U. Type O diagnoses
+ambiguous fibers; type P diagnoses missing definition. Types 1 and 2
+are one-sided start-zero and two-sided signed zero/phase diagnostics.
+m₂ is the greatest operation-closed subset of the singleton-fiber set,
+not the target space. Fiber-invariant statements may still factor through
+a non-injective map; this is weaker than unique reconstruction in m₂.
+CRA imposes common declared context, projection, domain and comparison
+structure. Δ₀ is a status marker, not a number. TRD uses a minimum
+three-edge closed comparison cycle; separately obtained edges can test
+closure, whereas derived ratios satisfy closure identically.

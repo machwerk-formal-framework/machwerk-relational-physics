@@ -1,48 +1,19 @@
 \section{Projection Loss Example}
 
-Let
+Fix a context, a partial projection $\Pi:D\to Y$, $D\subseteq\mathcal U$,
+and a statement $S:D\to Z$. Put $F(y)=\Pi^{-1}(\{y\})$.
+A projected statement exists uniquely on $\Pi(D)$ precisely when
 \[
-\Pi : \mathcal{U} \rightarrow \mathcal{M}
+\Pi(u)=\Pi(v)\Longrightarrow S(u)=S(v)\quad(u,v\in D).
 \]
-be a projection from the relational full space into an observable calculation space.
+Indeed, define $\bar S(y)=S(u)$ for any $u\in F(y)$.
+This establishes factorization, not full state reconstruction.
+For MACHWERK's stricter validity claim, additionally require the
+context's operation-closed $m_2\subseteq A_\Pi$ and the CRA conditions.
 
-Assume two distinct relational states
-\[
-u_1 \neq u_2 \in \mathcal{U}
-\]
-such that
-\[
-\Pi(u_1) = \Pi(u_2).
-\]
-
-\subsection*{Loss of Injectivity}
-
-The projection $\Pi$ is not injective in this region.
-
-Therefore, the observable image in $\mathcal{M}$ does not uniquely determine
-the originating relational state in $\mathcal{U}$.
-
-\subsection*{Consequences}
-
-Any statement
-\[
-S(u)
-\]
-that distinguishes between $u_1$ and $u_2$ is not invariant under $\Pi$.
-
-\subsection*{CRA Evaluation}
-
-A statement is physically admissible only if:
-\[
-\Pi(u_1) = \Pi(u_2) \Rightarrow S(u_1) = S(u_2).
-\]
-
-This condition is violated here.
-
-\subsection*{Result}
-
-The computation remains formally valid.
-
-The physical interpretation is inadmissible.
-
-This marks the transition to the Schwarzgrenze.
+Set $D=\{0,1,2\}\times\{0,1\}$, $\Pi(x,b)=x$.
+If $T(x,b)=((x+1)\bmod 3,b)$, then
+$\bar T(x)=(x+1)\bmod 3$ satisfies $\Pi\circ T=\bar T\circ\Pi$.
+The projected dynamics is bijective although every fiber is ambiguous.
+The individual origin is lost; recursion and invertibility on the quotient
+are not necessarily lost. The strict $m_2$ is empty for this projection.

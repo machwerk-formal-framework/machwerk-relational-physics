@@ -1,24 +1,17 @@
 \section{Momentum}
 
-Momentum is a relational quantity.
+In a Newtonian constant-mass reference model, $\mathbf p=m\mathbf v$;
+in the relativistic free-particle model, $\mathbf p=\gamma m\mathbf v$ with
+$\gamma=(1-|\mathbf v|^2/c^2)^{-1/2}$ and $|\mathbf v|<c$.
+A scalar rate gradient does not define momentum without further structure.
 
-It arises from the comparison of process rate changes
-across a reference structure.
-
-\subsection{Formal Character}
-
-Momentum exists only where directional relational ordering
-is well-defined under projection.
-
-\subsection{Admissibility}
-
-Momentum statements require:
-\begin{itemize}
-\item stable relational direction
-\item injective projection
-\end{itemize}
-
-\subsection{Boundary Behavior}
-
-At Schwarzgrenzen, directional distinction collapses.
-Momentum becomes physically inadmissible.
+Fix a context, a partial projection $\Pi:D\to Y$, $D\subseteq\mathcal U$,
+and a statement $S:D\to Z$. Put $F(y)=\Pi^{-1}(\{y\})$.
+A projected statement exists uniquely on $\Pi(D)$ precisely when
+\[
+\Pi(u)=\Pi(v)\Longrightarrow S(u)=S(v)\quad(u,v\in D).
+\]
+Indeed, define $\bar S(y)=S(u)$ for any $u\in F(y)$.
+This establishes factorization, not full state reconstruction.
+For MACHWERK's stricter validity claim, additionally require the
+context's operation-closed $m_2\subseteq A_\Pi$ and the CRA conditions.

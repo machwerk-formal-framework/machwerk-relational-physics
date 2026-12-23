@@ -1,24 +1,18 @@
-# Applications — Formal Use Cases
+# Applications — formal use cases
 
-This directory contains formal applications of the MACHWERK framework.
+Start with the four boundary examples, then the three Δ₀ examples and the minimal TRD comparison. No simulation or physical law is inferred.
 
-All files in this directory:
-- use only definitions from the formal core
-- introduce no new axioms
-- contain no physical interpretation
-- contain no narrative explanation
+Reference: Stefan Schwarz, *MACHWERK*, second edition, 2026,
+[DOI 10.5281/zenodo.25557750](https://doi.org/10.5281/zenodo.25557750).
+These are readable LaTeX fragments, not executable proofs or experimental results.
 
-Each application demonstrates how relational statements
-can be evaluated for admissibility using:
-
-- projection structure
-- injectivity conditions
-- m₂ validity domain
-- Schwarzgrenze (Σ)
-- CRA axiom
-- TRD axiom
-
-These applications are not simulations.
-They are formal admissibility checks.
-
-If a statement fails, it fails structurally — not numerically.
+Use a context-specific partial map Pi: D → Y, D ⊆ U. Type O diagnoses
+ambiguous fibers; type P diagnoses missing definition. Types 1 and 2
+are one-sided start-zero and two-sided signed zero/phase diagnostics.
+m₂ is the greatest operation-closed subset of the singleton-fiber set,
+not the target space. Fiber-invariant statements may still factor through
+a non-injective map; this is weaker than unique reconstruction in m₂.
+CRA imposes common declared context, projection, domain and comparison
+structure. Δ₀ is a status marker, not a number. TRD uses a minimum
+three-edge closed comparison cycle; separately obtained edges can test
+closure, whereas derived ratios satisfy closure identically.

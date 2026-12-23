@@ -1,56 +1,40 @@
-\section{Projection}
+\section{Partial projection and fibers}
 
-\subsection{Definition}
-
-A projection is a mapping
+Fix a context $k$ specifying a relational model, reference structure,
+measurement conditions and permitted operations. An observation or projection
+is a partial map
 \[
-\Pi : \mathcal{U} \rightarrow \mathcal{M}
+\Pi_k:D_k\longrightarrow Y_k,\qquad D_k\subseteq\mathcal U.
 \]
-from the relational reference domain $\mathcal{U}$
-into an observable or computable domain $\mathcal{M}$.
+Projection means a map, not necessarily a linear or idempotent operator.
+It may be injective or non-injective, and need not be onto $Y_k$.
+It is undefined on $\mathcal U\setminus D_k$.
 
-$\Pi$ is not assumed to preserve structure,
-distance, dimensionality, or separability.
-
-\subsection{Properties}
-
-In general, $\Pi$ is:
-\begin{itemize}
-    \item information-reducing,
-    \item context-dependent,
-    \item not globally injective,
-    \item not required to be surjective.
-\end{itemize}
-
-\subsection{Injectivity}
-
-Injectivity is a local property.
-
-$\Pi$ is injective on a subset $A \subset \mathcal{U}$ if:
+The fiber at $y$ is
 \[
-\forall u_1,u_2 \in A:
-\Pi(u_1)=\Pi(u_2)\Rightarrow u_1=u_2
+F_k(y)=\{u\in D_k:\Pi_k(u)=y\}=\Pi_k^{-1}(\{y\}).
 \]
+Fibers are well-defined even for a non-injective map. A state is individually
+reconstructible exactly when its observed fiber has one element.
+The source is partitioned into
+\[
+ A_k=\{u\in D_k:|F_k(\Pi_k(u))|=1\},\quad
+ B_k=\{u\in D_k:|F_k(\Pi_k(u))|>1\},\quad
+ C_k=\mathcal U\setminus D_k.
+\]
+Undefined evaluation $C_k$ differs from ambiguity $B_k$.
 
-Only in injective regions
-does a unique physical interpretation exist.
+For any defined quantity $q:D_k\to Z$, there exists exactly one
+$\bar q:\Pi_k(D_k)\to Z$ satisfying $q=\bar q\circ\Pi_k$ iff
+$q$ is constant on all fibers. Necessity follows by applying $\bar q$
+to equal observations. For sufficiency, define $\bar q(y)$ as the
+common value on the nonempty fiber of $y$.
+This also applies to predicates and is weaker than reconstructing
+the entire source state.
 
-\subsection{Loss of injectivity}
-
-The loss of injectivity marks
-the transition from $m_2$ to $m_3$.
-
-This transition is not a physical event,
-but a structural property of the projection.
-
-\subsection{Interpretational consequence}
-
-Projection does not create reality.
-
-It limits access to relational structure.
-
-Different relational states in $\mathcal{U}$
-may appear identical after projection.
-
-This ambiguity is formal,
-not ontological.
+The map $\Pi_k$ defines the equivalence relation
+$u\sim v$ iff $\Pi_k(u)=\Pi_k(v)$ on $D_k$.
+A refined observation $(\Pi_k,Q)$ on the common domain splits fibers;
+its actual discriminating power depends on $Q$ and its domain.
+Different contexts must be transferred by explicitly compatible maps,
+not by assuming numerical equality establishes identical referents.

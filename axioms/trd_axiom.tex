@@ -1,82 +1,40 @@
-\section{TRD Axiom}
+\section{TRD minimum axiom and network closure}
 
-\textbf{TRD Axiom (Three-Relation Admissibility)}
+A completed Three-Reaction Dynamics (TRD) unit contains at least three
+distinct comparisons forming a closed simple cycle. In a simple graph
+without self-loops or parallel edges, two edges cannot form a cycle.
+A reversed edge is a reciprocal representation of the same comparison,
+not an additional independent measurement. Three is a minimum, not a maximum.
 
-A physically admissible comparative statement requires
-a minimum of three distinct relational quantities.
+For compatible positive representatives $R_i$, define $X_{ij}=R_i/R_j$.
+A triangle with positive data $(a,b,c)=(X_{12},X_{23},X_{13})$
+has a realization iff $ab=c$. Necessity is cancellation; sufficiency
+follows by choosing $(R_1,R_2,R_3)=(ab,b,1)$. Uniqueness is up to common
+positive rescaling. Three distinct edges need only two independent quotient
+coordinates after closure.
 
-Let
+Thus the independent-comparison residual
 \[
-R_1, R_2, R_3
+\varepsilon=\log \widehat X_{12}+\log \widehat X_{23}
+               -\log \widehat X_{13}
 \]
-be three distinguishable process rates.
+tests exact compatibility. A third edge computed from the first two does
+not independently validate the model. Nonzero residual does not determine
+which edge is erroneous. With uncertainty, account for the full covariance
+of log comparisons $c^TVc$, $c=(1,1,-1)^T$, when defined.
 
-Only ratios of rates are admissible:
-\[
-X_{ij} := \frac{R_i}{R_j}
-\]
+For a connected simple graph of positive comparisons, orient edges and
+put $x_{ij}=\log X_{ij}=-x_{ji}$. Global representation
+$x_{ij}=r_i-r_j$ exists iff all finite closed oriented walks have sum zero.
+Necessity is telescoping. For sufficiency, choose a root and integrate
+along paths to it; the closed-walk condition makes the result path independent.
+For a finite graph with $n$ vertices and $m$ edges, a spanning-tree basis
+provides $m-n+1$ independent cycle constraints. Each disconnected component
+has its own free scale. Local triangle closure need not suffice for global
+closure on a coupled graph.
 
-A comparison is admissible if and only if
-it can be expressed as a relation among at least three such ratios.
-
-The ordered triple together with its relational reference structure defines
-the comparison context. A differently coupled or differently referenced triple
-defines a different context, even when the same symbols are reused.
-
-\subsection*{Formal Condition}
-
-A relational statement $S$ is admissible if and only if
-there exists a triple
-\[
-(R_1, R_2, R_3)
-\]
-such that
-\[
-S = S(X_{12}, X_{23}, X_{31})
-\]
-
-Statements depending on fewer than three relationally independent
-rates are underdetermined and not invariant under reference change.
-
-\subsection*{Invariance Property}
-
-The TRD structure is invariant under global rescaling:
-\[
-\forall \lambda > 0:\quad
-(R_1, R_2, R_3) \mapsto (\lambda R_1, \lambda R_2, \lambda R_3)
-\]
-
-All admissible relations remain unchanged under this transformation.
-
-This invariance applies within a fixed TRD context. It does not identify
-distinct couplings as one context.
-
-\subsection*{Exclusion}
-
-TRD does not define:
-\begin{itemize}
-    \item time evolution,
-    \item causality,
-    \item dynamics,
-    \item physical mechanisms.
-\end{itemize}
-
-It defines only the minimal structural condition
-for relational comparability.
-
-\subsection*{Boundary Robustness}
-
-In regions where pairwise relations lose uniqueness
-(e.g. non-injective projection regions),
-TRD comparisons remain formally well-defined
-as long as relational consistency is preserved.
-
-If the applicable TRD context is itself not uniquely determined,
-the comparison is underdetermined. It may remain formally writable,
-but it is not physically admissible in $m_2$.
-
-\subsection*{Role}
-
-The TRD axiom defines the minimal admissible comparison structure
-within the formal framework.
-It precedes and constrains all higher-order statements.
+A TRD-derived quantity is a typed evaluation of a completed unit or
+compatible network, with an independent calibrated reference for a
+dimensional output. The axiom sets a minimum comparison structure within
+MACHWERK; it does not assert that other mathematical systems cannot use fewer
+relations. It neither supplies an evolution rule nor proves physical laws.

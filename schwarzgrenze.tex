@@ -1,69 +1,59 @@
-\section{Schwarzgrenze}
+\section{Four typed Schwarz boundaries}
 
-\subsection{Definition}
+Fix the partial projection $\Pi:D\to Y$ on $\mathcal U$ and its fibers
+$F(y)$. The second edition distinguishes four diagnoses, not four
+mandatory geometric surfaces.
 
-The \emph{Schwarzgrenze} $\Sigma$ denotes the structural boundary
-at which a projection loses injectivity.
-
-Formally, let
+\paragraph{Type 1: one-sided zero.}
+For a defined nonnegative evaluation $q:D_q\to[0,\infty)$ whose zero
+and positive values are attainable, define
 \[
-\Pi : \mathcal{U} \rightarrow m
+ \Sigma_q^{(1)}=\{u\in D_q:q(u)=0\}.
 \]
-be a projection.
+An initial zero is not compulsory for a model.
 
-Then the Schwarzgrenze is defined as:
+\paragraph{Type 2: sign or phase boundary.}
+For a signed continuous evaluation $s:D_s\to\mathbb R$ on a
+specified topological domain, let $D_+=\{s>0\}$ and $D_-=\{s<0\}$.
+Then
 \[
-\Sigma := \{\, u \in \mathcal{U} \mid \Pi \text{ is not injective at } u \,\}
+ \Sigma_s^{(2)}=s^{-1}(\{0\})\cap\overline{D_+}\cap\overline{D_-}.
+\]
+Closures are relative to the defined domain. An explicitly specified
+discrete transition relation can replace this continuity construction.
+For phases, choose a local signed phase coordinate or a defined transition;
+do not infer a defined phase at a zero-amplitude state.
+
+\paragraph{Type O: open projection (ambiguity).}
+\[
+ \Sigma_\Pi^{(O)}=\{u\in D:|F(\Pi(u))|>1\}.
 \]
 
-At $\Sigma$, distinct relational configurations
-become indistinguishable under projection.
+\paragraph{Type P: closed projection (undefined evaluation).}
+\[
+ \Sigma_\Pi^{(P)}=\mathcal U\setminus D.
+\]
+Type P is not a zero value. Type O is not the same as type P.
+Their union is a projection-related diagnostic, not necessarily a
+topological boundary and not automatically equal to the boundary of $m_2$.
 
-\subsection{Logical meaning}
+\paragraph{Combination and invariance.}
+Typed sets can be combined on appropriately transported common domains.
+A state can satisfy more than one type. If $g$ and $h$ are bijections
+of source and target and $\Pi'\circ g=h\circ\Pi$ on the transported domain,
+then $F'(h(y))=g(F(y))$ and types O and P are transported by $g$.
+Positive rescaling of the nonnegative and signed evaluations preserves
+the respective zero sets; type 2 additionally requires transport of
+the topology or specified transition relation. A reversal can interchange
+the two sides. This is structural covariance, not a proof of universal
+scale invariance.
 
-Crossing the Schwarzgrenze does not invalidate formal expressions.
-All algebraic and relational operations remain well-defined.
-
-What is lost is not computability,
-but unambiguous physical reference.
-
-Beyond $\Sigma$, statements no longer admit
-a unique relational preimage.
-
-\subsection{No physical ontology}
-
-The Schwarzgrenze is not a physical object,
-not a horizon,
-and not a singularity.
-
-It is a property of the mapping $\Pi$,
-not of the relational space $\mathcal{U}$.
-
-Any interpretation of $\Sigma$
-as a material or dynamical entity
-constitutes a category error.
-
-\subsection{Universality}
-
-Schwarzgrenzen are not restricted
-to specific physical scales.
-
-Planck limits, causal horizons,
-measurement cutoffs,
-and resolution thresholds
-are particular manifestations
-of the same structural phenomenon.
-
-\subsection{Function}
-
-The Schwarzgrenze serves to:
-
-\begin{itemize}
-    \item mark the boundary of physical interpretability,
-    \item separate computation from interpretation,
-    \item prevent implicit category transitions.
-\end{itemize}
-
-Formal continuation beyond $\Sigma$
-is explicitly permitted,
-but carries no physical truth value.
+\paragraph{Dimensional example.}
+Use the tagged union of $X=\mathbb R^2$ and $Y=\mathbb R^3$ solely as
+a comparison example. The embedding $i(x,y)=(x,y,0)$ supplies a new
+coordinate equal to zero; $z$ is absent on $X$ itself (type P).
+Projection $\pi(x,y,z)=(x,y)$ has fibers $\{(x,y,z):z\in\mathbb R\}$,
+so all source points in $Y$ have type O. On $Y$, $|z|=0$ is type 1
+and $z=0$ is type 2. They coincide as sets here but have different
+semantics. A slice and a projection are separate operations.
+No ambient Euclidean container is assumed by the general formalism.
