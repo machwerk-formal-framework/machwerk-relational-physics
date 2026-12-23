@@ -62,17 +62,22 @@ def one_sided_zero(evaluation):
     return {u for u, v in evaluation.items() if v == 0}
 
 
-def signed_transition_zero(evaluation, neighbors):
-    """Discrete type 2 using a specified adjacency to both sign regions.
+def signed_transition_zero(evaluation, successors):
+    """Discrete type 2 using directed, explicitly allowed transitions.
 
-    This finite diagnostic is not the topological-closure definition for a
-    continuous model. States at zero must have a defined positive and negative
-    adjacent state in the supplied relation.
+    A zero state is counted only if an allowed two-edge path arrives from
+    one sign region and departs into the opposite sign region. For undirected
+    adjacency, supply both directions. Undefined states are excluded.
+    This is the book's finite transition example, not a continuous topology.
     """
+    graph = {u: set(vs) for u, vs in successors.items() if u in evaluation}
     result = set()
     for u, value in evaluation.items():
-        if value == 0:
-            adj = [evaluation[v] for v in neighbors.get(u, ()) if v in evaluation]
-            if any(v > 0 for v in adj) and any(v < 0 for v in adj):
-                result.add(u)
+        if value != 0:
+            continue
+        incoming = [evaluation[v] for v, vs in graph.items() if u in vs]
+        outgoing = [evaluation[v] for v in graph.get(u, ()) if v in evaluation]
+        if ((any(v < 0 for v in incoming) and any(v > 0 for v in outgoing))
+                or (any(v > 0 for v in incoming) and any(v < 0 for v in outgoing))):
+            result.add(u)
     return result

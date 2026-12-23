@@ -19,6 +19,14 @@ This revision aligns the repository with the mathematical second edition
 - Added reproducible gate-error calculations, reference-estimate CSV, finite
   structural algorithms and executable regression tests.
 
+The final release audit tightened the discrete type-2 implementation to
+require an allowed directed crossing through zero and checked graph closure
+against an independent simple-cycle oracle on 4,096 graph assignments,
+including reversed orientations. It also checked the type O/P partition and
+covariance under source/target recoding, as well as compatible quantities
+on non-singleton fibers and recursive closure. The expanded 25-test suite
+and quantum reproduction pass locally.
+
 The revised repository is a mathematical reference and reproduction resource.
 It does not claim independent confirmation of physical theories or a general
 experimental validation of the formalism. Historical editions can be consulted

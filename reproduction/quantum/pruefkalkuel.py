@@ -28,6 +28,7 @@ def phase_fiber(a, b, y=None):
 
 def trd_graph(edges):
     """Exact positive ratio consistency. Edges are (i,j,Xij).
+    Checks compatibility, not the presence of a completed TRD in every edge.
     Input provenance and independence must be established separately."""
     edges=list(edges)
     adj=defaultdict(list)
@@ -54,7 +55,8 @@ def trd_graph(edges):
     out=[]
     for i,j,x in edges:
         x=F(x);ratio=(R[i]/R[j])/x
-        out.append({"edge":[i,j],"closure_ratio":str(ratio),"log_residual":math.log(ratio.numerator)-math.log(ratio.denominator)})
+        out.append({"edge":[i,j],"closure_ratio":str(ratio),"log_residual":(math.log1p(float(ratio-1)) if F(1,2)<=ratio<=2 else
+                         math.log(ratio.numerator)-math.log(ratio.denominator))})
     return {"exactly_consistent":all(e["closure_ratio"]=="1" for e in out),
             "components":len(roots),"cycle_rank":len(edges)-len(R)+len(roots),"representatives":{k:str(v) for k,v in R.items()},
             "residuals":out}

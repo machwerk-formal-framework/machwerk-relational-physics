@@ -52,7 +52,7 @@ class CoreTests(unittest.TestCase):
     def test_typed_zeroes(self):
         self.assertEqual(one_sided_zero({0: 0, 1: 1}), {0})
         self.assertEqual(signed_transition_zero({-1: -1, 0: 0, 1: 1},
-                                                {0: [-1, 1]}), {0})
+                                                {-1: [0], 0: [1]}), {0})
 
     def test_missing_negative_side(self):
         self.assertEqual(signed_transition_zero({0: 0, 1: 1}, {0: [1]}), set())

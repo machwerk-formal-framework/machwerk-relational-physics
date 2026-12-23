@@ -21,6 +21,11 @@ Then
 \]
 Closures are relative to the defined domain. An explicitly specified
 discrete transition relation can replace this continuity construction.
+For example, for directed allowed transitions $\leadsto$ a zero state $u$
+qualifies if an allowed path $u_-\leadsto u\leadsto u_+$ has
+$s(u_-)<0<s(u_+)$, or if the reversed sign ordering is allowed.
+Merely having two outgoing edges from the zero state need not permit a
+crossing. The transition relation is model data, not a time assumption.
 For phases, choose a local signed phase coordinate or a defined transition;
 do not infer a defined phase at a zero-amplitude state.
 
@@ -33,7 +38,11 @@ do not infer a defined phase at a zero-amplitude state.
 \[
  \Sigma_\Pi^{(P)}=\mathcal U\setminus D.
 \]
-Type P is not a zero value. Type O is not the same as type P.
+Type P is not a zero value. One may use a tagged status codomain
+$V^*=V\mathbin{\dot\cup}\{\bot\}$ and assign $\bot$ only as the diagnostic
+for an undefined evaluation. It is not a value in $V$.
+Type O is not the same as type P: they are disjoint for the same
+map, but may both apply to a state for different evaluations.
 Their union is a projection-related diagnostic, not necessarily a
 topological boundary and not automatically equal to the boundary of $m_2$.
 

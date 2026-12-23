@@ -31,7 +31,17 @@ of a partial map, factorization of a finite quantity through its observation,
 and the greatest recursively closed reconstructible domain m2. The tests
 include ambiguity versus undefined evaluation, a fiber-constant quantity on a
 non-singleton fiber, loss of closure, empty greatest fixed point, and cycle
-inconsistency.
+inconsistency. The discrete sign-boundary check requires an actual directed
+two-edge crossing through zero, not merely two outgoing edges. This makes its
+semantics agree with Chapter 2 of the monograph.
+
+The release audit adds independent enumeration of 4,096 possible four-vertex
+comparison graphs (also in reverse orientation), 256 partial maps with 24
+bijective source recodings each, explicit locally closed triangles with a
+globally inconsistent square, and boundary/closure counterexamples.
+The full suite has 25 tests; the quantum reproduction additionally checks
+4,221 rational admissibility cases. These finite checks support, but do not
+replace, the general mathematical proofs.
 
 ## Data provenance
 
