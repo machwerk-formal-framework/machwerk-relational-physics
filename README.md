@@ -4,9 +4,11 @@
 
 [Monograph (2nd edition, open access)](https://doi.org/10.5281/zenodo.25557750) · [Formal core](#formal-core) · [Worked examples](formal_core/examples/) · [Quantum computing research case](reproduction/README.md) · [ORCID](https://orcid.org/0009-0002-2093-8525)
 
+**Hardcover (second expanded edition):** 458 pages · ISBN 979-8-1563-2007-3 · [Amazon](https://www.amazon.de/dp/B0HXLKZNP7)
+
 MACHWERK develops a mathematical calculus for testing what follows from a specified system of relations, operations and observations. Its reference domain requires no presupposed Euclidean geometry, metric, physical container or fundamental time parameter. These structures can be supplied explicitly where an application requires them.
 
-The second, mathematically revised edition (450 pages, German, published 23 December 2026) distinguishes four typed Schwarz boundaries, derives a recursive validity domain, and extends Three-Reaction Dynamics (TRD) to coupled comparison networks. It includes a research case on quantum gate error characterization based on published experimental estimates.
+The second, expanded edition (450 pages, German, published 23 December 2026) distinguishes four typed Schwarz boundaries, derives a recursive validity domain, and extends Three-Reaction Dynamics (TRD) to coupled comparison networks. It includes a research case on quantum gate error characterization based on published experimental estimates.
 
 ## What can be determined from observations?
 
@@ -93,7 +95,7 @@ The .tex fragments are mathematical documentation, not executable programs. Use 
 
 ## Citation
 
-Stefan Schwarz (2026). *MACHWERK: Formale Bedingungen physikalischer Beschreibbarkeit und Three-Reaction Dynamics*. Second, mathematically revised edition. Zenodo, 450 pp. DOI: [10.5281/zenodo.25557750](https://doi.org/10.5281/zenodo.25557750).
+Stefan Schwarz (2026). *MACHWERK: Formale Bedingungen physikalischer Beschreibbarkeit und Three-Reaction Dynamics*. Second, expanded edition. Zenodo, 450 pp. DOI: [10.5281/zenodo.25557750](https://doi.org/10.5281/zenodo.25557750).
 
 - First edition (historical reference): [10.5281/zenodo.18478523](https://doi.org/10.5281/zenodo.18478523).
 - Concept DOI for all editions: [10.5281/zenodo.18478522](https://doi.org/10.5281/zenodo.18478522).
